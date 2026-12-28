@@ -1448,3 +1448,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: #132847;
   border-color: #EEF2F7;
 }
+
+/* Portal-managed phone links */
+[data-ab-phone][hidden] { display: none !important; }
+.footer-bottom [data-ab-phone] {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

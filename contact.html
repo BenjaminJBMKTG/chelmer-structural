@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Request an Independent Essex Subsidence Survey | Chelmer Structural</title>
   <meta name="description" content="Submit your Essex postcode and crack details to be introduced to an independent chartered structural engineer or surveyor with no repair work to sell.">
-  <link rel="canonical" href="https://www.chelmerstructural.co.uk/contact.html">
+  <link rel="canonical" href="https://www.chelmerstructural.co.uk/contact">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chelmer Structural">
   <meta property="og:title" content="Request an Independent Essex Subsidence Survey | Chelmer Structural">
   <meta property="og:description" content="Submit your Essex postcode and crack details to be introduced to an independent chartered structural engineer or surveyor with no repair work to sell.">
-  <meta property="og:url" content="https://www.chelmerstructural.co.uk/contact.html">
+  <meta property="og:url" content="https://www.chelmerstructural.co.uk/contact">
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -34,7 +34,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Request a Survey",
-      "item": "https://www.chelmerstructural.co.uk/contact.html"
+      "item": "https://www.chelmerstructural.co.uk/contact"
     }
   ]
 }
@@ -45,16 +45,16 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+      <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
         <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
-        <a href="crack-diagnosis-guide.html">Crack Guide</a>
-        <a href="subsidence-survey-costs-essex.html">Survey Costs</a>
-        <a href="pre-purchase-structural-survey.html">Buying on Clay</a>
-        <a href="tree-roots-london-clay.html">Trees & Clay</a>
-        <a href="areas-covered.html">Essex Areas</a>
-        <a class="nav-cta" href="contact.html" aria-current="page">Request a Survey</a>
+        <a href="/crack-diagnosis-guide">Crack Guide</a>
+        <a href="/subsidence-survey-costs-essex">Survey Costs</a>
+        <a href="/pre-purchase-structural-survey">Buying on Clay</a>
+        <a href="/tree-roots-london-clay">Trees & Clay</a>
+        <a href="/areas-covered">Essex Areas</a>
+        <a class="nav-cta" href="/contact" aria-current="page">Request a Survey</a>
       </nav>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -68,13 +68,13 @@
 
   <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
     <nav>
-      <a href="index.html">Home</a>
-      <a href="crack-diagnosis-guide.html">Crack Guide</a>
-      <a href="subsidence-survey-costs-essex.html">Survey Costs</a>
-      <a href="pre-purchase-structural-survey.html">Buying on Clay</a>
-      <a href="tree-roots-london-clay.html">Trees & Clay</a>
-      <a href="areas-covered.html">Essex Areas</a>
-      <a class="drawer-cta" href="contact.html">Request an Independent Survey</a>
+      <a href="/">Home</a>
+      <a href="/crack-diagnosis-guide">Crack Guide</a>
+      <a href="/subsidence-survey-costs-essex">Survey Costs</a>
+      <a href="/pre-purchase-structural-survey">Buying on Clay</a>
+      <a href="/tree-roots-london-clay">Trees & Clay</a>
+      <a href="/areas-covered">Essex Areas</a>
+      <a class="drawer-cta" href="/contact">Request an Independent Survey</a>
     </nav>
   </div>
 
@@ -83,7 +83,7 @@
     <section class="contact-hero">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a> <span>/</span> <span>Request a Survey</span>
+          <a href="/">Home</a> <span>/</span> <span>Request a Survey</span>
         </nav>
 
         <div class="contact-hero__intro">
@@ -95,7 +95,7 @@
 
         <div class="contact-split">
           <div class="form-card">
-            <form id="survey-enquiry-form" class="form-grid" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
+            <form id="survey-enquiry-form" class="form-grid" data-ab-lead data-success="Thank you. Your enquiry has been received and will be passed to an independent structural engineer covering your Essex postcode." action="https://portal.absystems.io/api/public/leads/chelmer-structural" method="POST">
               <div class="form-row-2">
                 <div class="form-field">
                   <label for="full-name">Your name</label>
@@ -138,6 +138,11 @@
                 <span>I understand Chelmer Structural is an independent referral service (not an underpinning contractor or insurance claims handler), may receive a referral fee from the independent engineer who accepts this enquiry, and will pass my details on so they can quote directly.</span>
               </label>
 
+              <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0">
+                <label for="company-url">Leave this field empty</label>
+                <input id="company-url" type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+              </div>
+
               <div>
                 <button class="btn btn-primary" type="submit">Submit Survey Enquiry</button>
               </div>
@@ -159,7 +164,7 @@
             <div class="fact-sheet">
               <div class="fact-sheet__title">What Happens Next</div>
               <p style="font-size: 0.9rem; margin-bottom: var(--space-3);">
-                Chelmer Structural is an independent UK referral desk focused solely on Essex postcodes. Enquiries are reviewed manually and answered by email, typically within <strong>1 working day</strong>.
+                Chelmer Structural is an independent UK referral desk focused solely on Essex postcodes. Your enquiry will be passed to an independent structural engineer or building surveyor covering your area.
               </p>
               <ol class="steps-list">
                 <li><strong>Postcode &amp; brief check:</strong> We match your postcode and crack description to an independent engineer covering that part of Essex.</li>
@@ -178,7 +183,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+          <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
             <img class="brand-logo brand-logo--footer" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="169" height="48">
           </a>
           <p class="footer-disclosure">
@@ -192,34 +197,34 @@
         <div class="footer-col">
           <h4>Diagnostic Guides</h4>
           <ul>
-            <li><a href="crack-diagnosis-guide.html">BRE 251 Crack Width Guide</a></li>
-            <li><a href="subsidence-survey-costs-essex.html">Essex Survey &amp; Monitoring Costs</a></li>
-            <li><a href="pre-purchase-structural-survey.html">Pre-Purchase Clay Surveys</a></li>
-            <li><a href="tree-roots-london-clay.html">Tree Roots &amp; London Clay</a></li>
-            <li><a href="contact.html">Request an Independent Survey</a></li>
+            <li><a href="/crack-diagnosis-guide">BRE 251 Crack Width Guide</a></li>
+            <li><a href="/subsidence-survey-costs-essex">Essex Survey &amp; Monitoring Costs</a></li>
+            <li><a href="/pre-purchase-structural-survey">Pre-Purchase Clay Surveys</a></li>
+            <li><a href="/tree-roots-london-clay">Tree Roots &amp; London Clay</a></li>
+            <li><a href="/contact">Request an Independent Survey</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Essex Town Guides</h4>
           <ul>
-            <li><a href="subsidence-survey-chelmsford.html">Chelmsford</a></li>
-            <li><a href="subsidence-survey-colchester.html">Colchester</a></li>
-            <li><a href="subsidence-survey-southend-on-sea.html">Southend-on-Sea</a></li>
-            <li><a href="subsidence-survey-brentwood.html">Brentwood</a></li>
-            <li><a href="subsidence-survey-loughton-epping.html">Loughton &amp; Epping</a></li>
-            <li><a href="subsidence-survey-basildon-billericay.html">Basildon &amp; Billericay</a></li>
-            <li><a href="subsidence-survey-harlow.html">Harlow</a></li>
-            <li><a href="areas-covered.html">All Essex Geology &amp; Areas</a></li>
+            <li><a href="/subsidence-survey-chelmsford">Chelmsford</a></li>
+            <li><a href="/subsidence-survey-colchester">Colchester</a></li>
+            <li><a href="/subsidence-survey-southend-on-sea">Southend-on-Sea</a></li>
+            <li><a href="/subsidence-survey-brentwood">Brentwood</a></li>
+            <li><a href="/subsidence-survey-loughton-epping">Loughton &amp; Epping</a></li>
+            <li><a href="/subsidence-survey-basildon-billericay">Basildon &amp; Billericay</a></li>
+            <li><a href="/subsidence-survey-harlow">Harlow</a></li>
+            <li><a href="/areas-covered">All Essex Geology &amp; Areas</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Sources &amp; Standards</h4>
           <ul>
-            <li><a href="crack-diagnosis-guide.html#bre-251">BRE Digest 251 Categories 0 to 5</a></li>
-            <li><a href="subsidence-survey-costs-essex.html#benchmarks">2026 ABI &amp; Checkatrade Figures</a></li>
-            <li><a href="areas-covered.html#geology">BGS London Clay Context</a></li>
+            <li><a href="/crack-diagnosis-guide#bre-251">BRE Digest 251 Categories 0 to 5</a></li>
+            <li><a href="/subsidence-survey-costs-essex#benchmarks">2026 ABI &amp; Checkatrade Figures</a></li>
+            <li><a href="/areas-covered#geology">BGS London Clay Context</a></li>
             <li><a href="llms.txt">Site Summary (llms.txt)</a></li>
           </ul>
         </div>
@@ -227,6 +232,7 @@
 
       <div class="footer-bottom">
         <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
+        <a href="#" data-ab-phone hidden></a>
         <div class="footer-credits">
           Selected Essex photography (Colchester, Epping, Moreton): Wikimedia Commons (CC BY-SA 2.0 / 4.0).</div>
       </div>
@@ -234,5 +240,6 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <script src="/ab-leads.js" data-site="chelmer-structural" defer></script>
 </body>
 </html>
