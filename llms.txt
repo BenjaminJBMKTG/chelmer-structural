@@ -1,0 +1,24 @@
+# Chelmer Structural (https://chelmerstructural.co.uk)
+
+> Independent diagnostic guidance and chartered structural engineer survey referrals for homeowners and buyers dealing with suspected subsidence or masonry cracking in Essex, UK.
+
+## Positioning & Compliance
+- Chelmer Structural is an independent information guide and survey referral service.
+- Referrals go strictly to independent chartered structural engineers and building surveyors who do not sell underpinning or resin injection.
+- We may receive a referral fee from an independent firm that accepts an introduction; users pay no extra fee to Chelmer Structural.
+- We do not handle, manage, or advise on insurance claims (FCA-regulated activity).
+
+## Core Pages
+- [Chelmer Structural Home](https://chelmerstructural.co.uk/): Independent Essex subsidence and crack diagnosis guide, BRE Digest 251 scale, and chartered structural engineer referrals.
+- [BRE 251 Crack Diagnosis Guide](https://chelmerstructural.co.uk/crack-diagnosis-guide.html): How to measure wall cracks (Categories 0 to 5) and separate Essex London Clay subsidence from plaster shrinkage or lintel failure.
+- [Essex Subsidence Survey Costs (2026)](https://chelmerstructural.co.uk/subsidence-survey-costs-essex.html): Itemised 2026 Essex structural survey fees (£625 to £1,725), CCTV drain checks, crack monitoring, and underpinning benchmarks.
+- [Pre-Purchase Structural Surveys on Essex Clay](https://chelmerstructural.co.uk/pre-purchase-structural-survey.html): When a RICS Level 3 survey is not enough and how a specific structural engineer inspection protects Essex buyers and mortgages.
+- [Tree Roots & London Clay in Essex](https://chelmerstructural.co.uk/tree-roots-london-clay.html): NHBC Chapter 4.2 high-water-demand trees on Essex London Clay and why sudden tree felling can trigger clay heave.
+- [Essex Geology & Areas Covered](https://chelmerstructural.co.uk/areas-covered.html): County-wide Essex subsidence geology hub covering CM, CO, SS, and IG10 postcodes.
+- [Request an Independent Essex Survey](https://chelmerstructural.co.uk/contact.html): 5-field enquiry form connecting Essex homeowners and buyers with independent structural engineers, with clear referral disclosure.
+- [Subsidence Survey Chelmsford (CM1 to CM3)](https://chelmerstructural.co.uk/subsidence-survey-chelmsford.html): Chelmer valley gravels vs London Clay across Old Moulsham, Springfield, Great Baddow, and Galleywood.
+- [Subsidence Survey Colchester (CO1 to CO4)](https://chelmerstructural.co.uk/subsidence-survey-colchester.html): Mixed London Clay and glacial sands across Lexden, New Town, Prettygate, and Wivenhoe.
+- [Subsidence Survey Southend-on-Sea (SS0 to SS9)](https://chelmerstructural.co.uk/subsidence-survey-southend-on-sea.html): Estuary clay slopes and bay-fronted period villas in Leigh-on-Sea, Chalkwell, Westcliff, and Thorpe Bay.
+- [Subsidence Survey Brentwood (CM13 to CM15)](https://chelmerstructural.co.uk/subsidence-survey-brentwood.html): London Clay and Claygate Beds across Shenfield, Hutton, Warley, and Ingatestone.
+- [Subsidence Survey Loughton & Epping (IG10, CM16)](https://chelmerstructural.co.uk/subsidence-survey-loughton-epping.html): Shrinkable clay bordering Epping Forest, Buckhurst Hill, Theydon Bois, and Chigwell.
+- [Subsidence Survey Basildon & Billericay (SS11 to SS16)](https://chelmerstructural.co.uk/subsidence-survey-basildon-billericay.html): Deep south-central Essex London Clay across Billericay, Basildon, Wickford, Pitsea, and Laindon.

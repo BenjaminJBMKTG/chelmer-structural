@@ -1,0 +1,69 @@
+# Chelmer Structural: Full Site Reference (https://chelmerstructural.co.uk)
+
+## Sourced 2026 UK & Essex Benchmarks
+- ABI Q3 2026: 13,000 new UK domestic subsidence claims (up from 8,000 a year earlier; quarterly record).
+- ABI Q2 2026: Average UK domestic subsidence claim reached £20,000.
+- British Geological Survey / Guardian (June 2026): Essex named alongside London and Kent among UK counties most vulnerable to clay shrink-swell subsidence.
+- Checkatrade 2026 cost benchmarks: Specific structural engineer subsidence survey £625 to £1,725 (average £1,175); underpinning averages £12,500 nationally.
+
+## BRE Digest 251 Crack Width Categories
+- Category 0 (< 0.1 mm): Hairline plaster marks, cosmetic.
+- Category 1 (0.1 to 1 mm): Fine internal cracks, monitor with dated photos.
+- Category 2 (1 to 5 mm): Slight damage; doors may stick; consider independent engineer inspection if new or diagonal.
+- Category 3 (5 to 15 mm): Moderate damage; book independent structural engineer survey and check drains promptly.
+- Category 4 (15 to 25 mm): Severe distortion; prompt chartered engineer assessment required.
+- Category 5 (> 25 mm): Very severe structural instability; urgent assessment required.
+
+## All Published Guides
+### Chelmer Structural Home
+URL: https://chelmerstructural.co.uk/
+Summary: Independent Essex subsidence and crack diagnosis guide, BRE Digest 251 scale, and chartered structural engineer referrals.
+
+### BRE 251 Crack Diagnosis Guide
+URL: https://chelmerstructural.co.uk/crack-diagnosis-guide.html
+Summary: How to measure wall cracks (Categories 0 to 5) and separate Essex London Clay subsidence from plaster shrinkage or lintel failure.
+
+### Essex Subsidence Survey Costs (2026)
+URL: https://chelmerstructural.co.uk/subsidence-survey-costs-essex.html
+Summary: Itemised 2026 Essex structural survey fees (£625 to £1,725), CCTV drain checks, crack monitoring, and underpinning benchmarks.
+
+### Pre-Purchase Structural Surveys on Essex Clay
+URL: https://chelmerstructural.co.uk/pre-purchase-structural-survey.html
+Summary: When a RICS Level 3 survey is not enough and how a specific structural engineer inspection protects Essex buyers and mortgages.
+
+### Tree Roots & London Clay in Essex
+URL: https://chelmerstructural.co.uk/tree-roots-london-clay.html
+Summary: NHBC Chapter 4.2 high-water-demand trees on Essex London Clay and why sudden tree felling can trigger clay heave.
+
+### Essex Geology & Areas Covered
+URL: https://chelmerstructural.co.uk/areas-covered.html
+Summary: County-wide Essex subsidence geology hub covering CM, CO, SS, and IG10 postcodes.
+
+### Request an Independent Essex Survey
+URL: https://chelmerstructural.co.uk/contact.html
+Summary: 5-field enquiry form connecting Essex homeowners and buyers with independent structural engineers, with clear referral disclosure.
+
+### Subsidence Survey Chelmsford (CM1 to CM3)
+URL: https://chelmerstructural.co.uk/subsidence-survey-chelmsford.html
+Summary: Chelmer valley gravels vs London Clay across Old Moulsham, Springfield, Great Baddow, and Galleywood.
+
+### Subsidence Survey Colchester (CO1 to CO4)
+URL: https://chelmerstructural.co.uk/subsidence-survey-colchester.html
+Summary: Mixed London Clay and glacial sands across Lexden, New Town, Prettygate, and Wivenhoe.
+
+### Subsidence Survey Southend-on-Sea (SS0 to SS9)
+URL: https://chelmerstructural.co.uk/subsidence-survey-southend-on-sea.html
+Summary: Estuary clay slopes and bay-fronted period villas in Leigh-on-Sea, Chalkwell, Westcliff, and Thorpe Bay.
+
+### Subsidence Survey Brentwood (CM13 to CM15)
+URL: https://chelmerstructural.co.uk/subsidence-survey-brentwood.html
+Summary: London Clay and Claygate Beds across Shenfield, Hutton, Warley, and Ingatestone.
+
+### Subsidence Survey Loughton & Epping (IG10, CM16)
+URL: https://chelmerstructural.co.uk/subsidence-survey-loughton-epping.html
+Summary: Shrinkable clay bordering Epping Forest, Buckhurst Hill, Theydon Bois, and Chigwell.
+
+### Subsidence Survey Basildon & Billericay (SS11 to SS16)
+URL: https://chelmerstructural.co.uk/subsidence-survey-basildon-billericay.html
+Summary: Deep south-central Essex London Clay across Billericay, Basildon, Wickford, Pitsea, and Laindon.
+
