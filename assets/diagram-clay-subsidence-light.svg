@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-labelledby="diag-title-light diag-desc-light">
+  <title id="diag-title-light">London Clay Seasonal Shrinkage and Stepped Diagonal Crack Geometry</title>
+  <desc id="diag-desc-light">Architectural cross-section showing a shallow brick strip foundation on Essex London Clay, tree root moisture extraction causing differential settlement, and a stepped diagonal crack widening at the top from a window opening.</desc>
+  <defs>
+    <pattern id="clay-hatch-light" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#9A5B2C" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <pattern id="brick-grid-light" width="24" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 12 H24 M12 0 V12 M0 0 V6" fill="none" stroke="rgba(24,32,38,0.12)" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow-light" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 L7 4 L1 7" fill="none" stroke="#9A5B2C" stroke-width="1.4"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="639" height="459" fill="#FAF9F5" stroke="rgba(24,32,38,0.18)"/>
+
+  <!-- Header title strip -->
+  <line x1="0" y1="42" x2="640" y2="42" stroke="rgba(24,32,38,0.18)"/>
+  <text x="20" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#182026">FIG. 01  LONDON CLAY SHRINK-SWELL MECHANISM</text>
+  <text x="620" y="26" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#9A5B2C">BRE DIGEST 251</text>
+
+  <!-- Ground strata -->
+  <rect x="1" y="292" width="638" height="167" fill="#EFECE4"/>
+  <line x1="1" y1="292" x2="639" y2="292" stroke="#182026" stroke-width="1.6"/>
+  <line x1="1" y1="316" x2="639" y2="316" stroke="rgba(24,32,38,0.12)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="20" y="446" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#4A555E">LONDON CLAY SUBSOIL (HIGH PLASTICITY SHRINK-SWELL)</text>
+
+  <!-- Desiccation / moisture extraction zone beneath corner -->
+  <path d="M275 316 Q360 318 475 318 Q528 338 502 376 Q430 398 332 386 Q274 374 268 338 Z" fill="url(#clay-hatch-light)" stroke="#9A5B2C" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <path d="M275 316 Q360 318 475 318 Q528 338 502 376 Q430 398 332 386 Q274 374 268 338 Z" fill="rgba(154,91,44,0.11)"/>
+
+  <!-- House masonry elevation -->
+  <g id="house-light">
+    <polygon points="44,132 190,68 336,132" fill="#EAE7DF" stroke="#182026" stroke-width="1.8" stroke-linejoin="miter"/>
+    <line x1="62" y1="132" x2="318" y2="132" stroke="#182026" stroke-width="1.4"/>
+    <rect x="82" y="72" width="26" height="44" fill="#F4F2EC" stroke="#182026" stroke-width="1.5"/>
+    <line x1="78" y1="72" x2="112" y2="72" stroke="#182026" stroke-width="1.8"/>
+
+    <rect x="62" y="132" width="256" height="160" fill="#F4F2EC" stroke="#182026" stroke-width="1.8"/>
+    <rect x="62" y="132" width="256" height="160" fill="url(#brick-grid-light)"/>
+
+    <!-- Shallow brick strip footing -->
+    <rect x="50" y="292" width="280" height="30" fill="#EAE7DF" stroke="#182026" stroke-width="1.6"/>
+    <line x1="62" y1="292" x2="62" y2="322" stroke="rgba(24,32,38,0.12)" stroke-width="1"/>
+    <line x1="318" y1="292" x2="318" y2="322" stroke="rgba(24,32,38,0.12)" stroke-width="1"/>
+
+    <!-- Windows -->
+    <rect x="96" y="156" width="54" height="50" fill="#FAF9F5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="123" y1="156" x2="123" y2="206" stroke="#182026" stroke-width="1"/>
+    <line x1="96" y1="181" x2="150" y2="181" stroke="#182026" stroke-width="1"/>
+
+    <rect x="230" y="156" width="54" height="50" fill="#FAF9F5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="257" y1="156" x2="257" y2="206" stroke="#182026" stroke-width="1"/>
+    <line x1="230" y1="181" x2="284" y2="181" stroke="#182026" stroke-width="1"/>
+
+    <rect x="96" y="226" width="54" height="46" fill="#FAF9F5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="123" y1="226" x2="123" y2="272" stroke="#182026" stroke-width="1"/>
+
+    <rect x="230" y="226" width="54" height="46" fill="#FAF9F5" stroke="#182026" stroke-width="1.4"/>
+    <line x1="257" y1="226" x2="257" y2="272" stroke="#182026" stroke-width="1"/>
+
+    <!-- Stepped diagonal subsidence crack -->
+    <path d="M284 156 L294 156 L294 166 L302 166 L302 178 L309 178 L309 190 L315 190 L315 204 L318 204" fill="none" stroke="#9A5B2C" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M284 226 L292 226 L292 236 L299 236 L299 248 L306 248 L306 260 L312 260 L312 274" fill="none" stroke="#9A5B2C" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+
+  <!-- Mature high-water-demand tree (shifted right for clear callout space) -->
+  <g id="tree-light">
+    <path d="M542 292 L547 212 L559 212 L566 292 Z" fill="#EAE7DF" stroke="#182026" stroke-width="1.5"/>
+    <path d="M508 214 C490 192 496 150 526 140 C540 120 574 120 588 140 C614 148 618 192 598 214 C580 223 524 223 508 214 Z" fill="none" stroke="#182026" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M546 292 C526 322 480 342 422 350 C382 355 348 346 322 332" fill="none" stroke="#9A5B2C" stroke-width="1.6"/>
+    <path d="M552 292 C536 332 492 364 426 372 C390 376 358 366 334 350" fill="none" stroke="#9A5B2C" stroke-width="1.3"/>
+    <path d="M560 292 C572 324 588 346 610 356" fill="none" stroke="#4A555E" stroke-width="1.1"/>
+  </g>
+
+  <!-- Settlement downward vector arrow -->
+  <line x1="330" y1="330" x2="330" y2="366" stroke="#9A5B2C" stroke-width="1.8" marker-end="url(#arrow-light)"/>
+
+  <!-- Callout 1: Stepped diagonal crack (clear open space above & left of tree) -->
+  <line x1="309" y1="168" x2="352" y2="104" stroke="#9A5B2C" stroke-width="1.1"/>
+  <circle cx="309" cy="168" r="3" fill="#9A5B2C"/>
+  <text x="358" y="98" font-family="'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="600" fill="#182026">Stepped diagonal crack</text>
+  <text x="358" y="113" font-family="'JetBrains Mono', monospace" font-size="10" fill="#9A5B2C">Wider at top (&gt; 3 mm)</text>
+
+  <!-- Callout 2: Shallow footing -->
+  <line x1="50" y1="306" x2="26" y2="356" stroke="#4A555E" stroke-width="1"/>
+  <circle cx="50" cy="306" r="2.5" fill="#4A555E"/>
+  <text x="20" y="374" font-family="'IBM Plex Sans', sans-serif" font-size="11" font-weight="600" fill="#182026">Shallow strip footing</text>
+  <text x="20" y="389" font-family="'JetBrains Mono', monospace" font-size="10" fill="#4A555E">Typically 0.6 to 0.9 m</text>
+
+  <!-- Callout 3: Moisture extraction (cleanly below the hatched oval) -->
+  <text x="415" y="410" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="11" font-weight="600" fill="#182026">Root moisture extraction</text>
+  <text x="415" y="424" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#9A5B2C">Summer clay shrinkage</text>
+
+  <!-- Callout 4: Tree distance dimension -->
+  <line x1="318" y1="276" x2="544" y2="276" stroke="#4A555E" stroke-width="1" stroke-dasharray="2 2"/>
+  <line x1="318" y1="271" x2="318" y2="281" stroke="#4A555E" stroke-width="1"/>
+  <line x1="544" y1="271" x2="544" y2="281" stroke="#4A555E" stroke-width="1"/>
+  <text x="431" y="270" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#4A555E">INFLUENCE ZONE (NHBC 4.2)</text>
+</svg>

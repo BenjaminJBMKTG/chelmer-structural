@@ -16,7 +16,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
@@ -45,19 +45,8 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Chelmer Structural home">
-        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <rect x="4" y="4" width="40" height="40" stroke="currentColor" stroke-width="1.75"/>
-  <path d="M11 25L24 13L37 25" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M15 25V37H33V25" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line class="accent-stroke" x1="24" y1="8" x2="24" y2="39" stroke-width="1.5"/>
-  <line class="accent-stroke" x1="18" y1="31" x2="30" y2="31" stroke-width="1.5"/>
-  <circle class="accent-fill" cx="24" cy="31" r="2.25"/>
-</svg>
-        <span class="brand-text">
-          <span class="brand-name">Chelmer Structural</span>
-          <span class="brand-sub">Essex Subsidence Surveys</span>
-        </span>
+      <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="crack-diagnosis-guide.html">Crack Guide</a>
@@ -91,83 +80,96 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="contact-hero">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="index.html">Home</a> <span>/</span> <span>Request a Survey</span>
         </nav>
-        <div class="hero-split__grid">
-          <div>
-            <div class="eyebrow">Independent Survey Referral</div>
-            <h1>Request an independent Essex subsidence survey</h1>
-            <p class="lead">
-              Describe your property, Essex postcode, and the cracking you have noticed. We pass enquiries to independent chartered structural engineers or building surveyors who do not sell underpinning or resin injection.
-            </p>
-          </div>
-          <div class="card">
-            <div class="card__tag">Clear Disclosure Before You Submit</div>
-            <h3>How our referral service works</h3>
-            <ul class="check-list">
-              <li><strong>No repair sales:</strong> Introductions go strictly to independent structural engineers and surveyors.</li>
-              <li><strong>Referral fee notice:</strong> We may receive a referral fee from the independent firm that accepts your enquiry. You pay no extra fee to Chelmer Structural.</li>
-              <li><strong>No insurance claims handling:</strong> We do not manage, negotiate, or advise on insurance claims.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section--chalk">
-      <div class="container">
-        <div class="grid-asym">
+        <div class="contact-hero__intro">
+          <div class="eyebrow">Independent Survey Referral</div>
+          <h1>Request an independent Essex subsidence survey</h1>
+          <p class="lead">
+            Tell us your Essex postcode, property type, and the cracking you have noticed. We pass enquiries strictly to independent chartered structural engineers or building surveyors who do not sell repair works.
+          </p>
+        </div>
+
+        <div class="contact-split">
           <div class="form-card">
             <form id="survey-enquiry-form" class="form-grid" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID" method="POST">
-              <div class="form-field">
-                <label for="full-name">Your name</label>
-                <input id="full-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sarah Clarke">
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="full-name">Your name</label>
+                  <input id="full-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sarah Clarke">
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email address</label>
+                  <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.co.uk">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="postcode">Essex postcode and town</label>
+                  <input id="postcode" name="postcode" type="text" required placeholder="e.g. CM2 8AB, Chelmsford">
+                </div>
+
+                <div class="form-field">
+                  <label for="property-type">Property type and approximate era</label>
+                  <select id="property-type" name="property_type" required>
+                    <option value="">Select property type</option>
+                    <option value="Victorian / Edwardian terrace or villa">Victorian / Edwardian terrace or villa</option>
+                    <option value="1930s to 1960s semi-detached or detached">1930s to 1960s semi-detached or detached</option>
+                    <option value="1970s to 1990s estate house">1970s to 1990s estate house</option>
+                    <option value="Modern property (2000 onwards)">Modern property (2000 onwards)</option>
+                    <option value="Listed or timber-framed period property">Listed or timber-framed period property</option>
+                    <option value="Pre-purchase enquiry (buying a property)">Pre-purchase enquiry (buying a property)</option>
+                  </select>
+                </div>
               </div>
 
               <div class="form-field">
-                <label for="email">Email address</label>
-                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.co.uk">
-              </div>
-
-              <div class="form-field">
-                <label for="postcode">Essex postcode and town</label>
-                <input id="postcode" name="postcode" type="text" required placeholder="e.g. CM2 6AB, Chelmsford">
-              </div>
-
-              <div class="form-field">
-                <label for="details">Property age, crack location, and approximate width</label>
-                <textarea id="details" name="details" required placeholder="e.g. 1930s semi-detached, 4 mm diagonal stepped crack above rear kitchen window, mature oak tree 10 m away. Buying or already own?"></textarea>
+                <label for="issue-summary">Describe the cracks or movement (location, approximate width in mm, and when you noticed them)</label>
+                <textarea id="issue-summary" name="message" required placeholder="Example: Stepped diagonal crack around 4 mm wide above the rear bay window, wider at the top, visible inside and outside. Mature oak tree roughly 8 m away."></textarea>
               </div>
 
               <label class="form-checkbox">
-                <input type="checkbox" name="consent" required>
-                <span>I consent to Chelmer Structural passing these details to an independent structural engineer or chartered surveyor covering my Essex area. I understand Chelmer Structural may receive a referral fee from that firm, and does not handle insurance claims.</span>
+                <input type="checkbox" name="referral_disclosure_ack" required>
+                <span>I understand Chelmer Structural is an independent referral service (not an underpinning contractor or insurance claims handler), may receive a referral fee from the independent engineer who accepts this enquiry, and will pass my details on so they can quote directly.</span>
               </label>
 
               <div>
-                <button class="btn btn-primary" type="submit">Send Survey Enquiry</button>
+                <button class="btn btn-primary" type="submit">Submit Survey Enquiry</button>
               </div>
 
               <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
             </form>
           </div>
 
-          <div class="prose-narrow">
-            <div class="eyebrow">What Happens Next</div>
-            <h2>Three clear steps</h2>
-            <ul class="check-list">
-              <li><strong>1. Postcode and scope check:</strong> Your enquiry is matched with an independent structural engineer or surveyor covering your Essex postcode.</li>
-              <li><strong>2. Direct fee quote:</strong> The engineer contacts you directly to confirm scope, site availability, and their fixed inspection fee (typically &pound;625 to &pound;1,725 depending on property size and scope).</li>
-              <li><strong>3. Independent written report:</strong> If you choose to instruct them, your contract is directly with the engineer and you receive an impartial written report with clear next steps.</li>
-            </ul>
-            <div class="notice-box">
-              <strong>Not sure whether your crack needs a survey yet?</strong>
-              Start with our <a href="crack-diagnosis-guide.html">BRE Digest 251 crack-width guide</a> or check <a href="subsidence-survey-costs-essex.html">Essex survey cost benchmarks</a> first.
+          <aside class="contact-sidebar">
+            <div class="disclosure-panel">
+              <div class="eyebrow">Clear Referral Disclosure</div>
+              <h2>How this service works</h2>
+              <ul class="check-list">
+                <li><strong>No repair sales:</strong> Introductions go strictly to independent chartered structural engineers and building surveyors.</li>
+                <li><strong>Referral fee notice:</strong> We may receive a referral fee from the independent firm that accepts your enquiry. You pay no extra fee to Chelmer Structural.</li>
+                <li><strong>No insurance claims handling:</strong> We do not manage, negotiate, or advise on insurance claims.</li>
+              </ul>
             </div>
-          </div>
+
+            <div class="fact-sheet">
+              <div class="fact-sheet__title">What Happens Next</div>
+              <p style="font-size: 0.9rem; margin-bottom: var(--space-3);">
+                Chelmer Structural is an independent UK referral desk focused solely on Essex postcodes. Enquiries are reviewed manually and answered by email, typically within <strong>1 working day</strong>.
+              </p>
+              <ol class="steps-list">
+                <li><strong>Postcode &amp; brief check:</strong> We match your postcode and crack description to an independent engineer covering that part of Essex.</li>
+                <li><strong>Direct fee quote:</strong> The engineer confirms their fixed inspection fee (typically <span class="mono">&pound;625 to &pound;1,725</span>) and next site visit slot directly with you.</li>
+                <li><strong>Written report:</strong> You instruct the engineer directly and receive an impartial written report with no obligation to use any repair contractor.</li>
+              </ol>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -178,19 +180,8 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a class="brand-link" href="index.html" style="color: var(--chalk);">
-            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <rect x="4" y="4" width="40" height="40" stroke="currentColor" stroke-width="1.75"/>
-  <path d="M11 25L24 13L37 25" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M15 25V37H33V25" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line class="accent-stroke" x1="24" y1="8" x2="24" y2="39" stroke-width="1.5"/>
-  <line class="accent-stroke" x1="18" y1="31" x2="30" y2="31" stroke-width="1.5"/>
-  <circle class="accent-fill" cx="24" cy="31" r="2.25"/>
-</svg>
-            <span class="brand-text">
-              <span class="brand-name">Chelmer Structural</span>
-              <span class="brand-sub">Essex Subsidence Surveys</span>
-            </span>
+          <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+            <img class="brand-logo brand-logo--footer" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="169" height="48">
           </a>
           <p class="footer-disclosure">
             Chelmer Structural is an independent diagnostic guide and survey referral service for Essex homeowners and property buyers. We connect enquiries with independent chartered structural engineers and building surveyors who do not sell underpinning or resin injection.
@@ -239,8 +230,7 @@
       <div class="footer-bottom">
         <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
         <div class="footer-credits">
-          Photography: Wikimedia Commons (CC BY-SA 2.0 / 4.0) by Peter Stack, PeterSouthEast99, David Howard, Smb1001, and Acabashi.
-        </div>
+          Selected Essex photography (Colchester, Epping, Moreton): Wikimedia Commons (CC BY-SA 2.0 / 4.0).</div>
       </div>
     </div>
   </footer>

@@ -1,20 +1,6 @@
-/* Chelmer Structural — Navigation, scroll state, progressive reveal, and enquiry form handling */
+/* Chelmer Structural: Navigation, progressive reveal, and enquiry form handling */
 (function () {
   document.documentElement.classList.add('js-ready');
-
-  // Sticky transparent header on homepage
-  const header = document.querySelector('.site-header--transparent');
-  if (header) {
-    const syncHeader = () => {
-      if (window.scrollY > 40) {
-        header.classList.add('is-scrolled');
-      } else {
-        header.classList.remove('is-scrolled');
-      }
-    };
-    syncHeader();
-    window.addEventListener('scroll', syncHeader, { passive: true });
-  }
 
   // Mobile menu drawer
   const toggle = document.querySelector('.nav-toggle');
@@ -34,7 +20,7 @@
     });
   }
 
-  // Scroll reveal
+  // Scroll reveal (immediately reveal elements already in or near viewport)
   const revealEls = document.querySelectorAll('[data-animate]');
   if ('IntersectionObserver' in window && revealEls.length) {
     const io = new IntersectionObserver(
@@ -46,7 +32,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.05, rootMargin: '0px 0px -10px 0px' }
     );
     revealEls.forEach((el) => io.observe(el));
   } else {

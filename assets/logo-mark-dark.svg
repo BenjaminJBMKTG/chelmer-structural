@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="Chelmer Structural emblem">
-  
-  <rect x="4" y="4" width="40" height="40" stroke="#161C20" stroke-width="1.75"/>
-  <path d="M11 25L24 13L37 25" stroke="#161C20" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M15 25V37H33V25" stroke="#161C20" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line x1="24" y1="8" x2="24" y2="39" stroke="#9A5B2C" stroke-width="1.5"/>
-  <line x1="18" y1="31" x2="30" y2="31" stroke="#9A5B2C" stroke-width="1.5"/>
-  <circle cx="24" cy="31" r="2.25" fill="#9A5B2C"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Chelmer Structural mark"><title>Chelmer Structural</title><g transform="translate(80 80) scale(.82) translate(-80 -86)"><path d="M101.05 9.15 A72 72 0 0 1 152.00 78.00 L152 154 L126 154 L126.00 78.00 A46 46 0 0 0 93.45 34.01 Z" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linejoin="miter"/><path d="M58.95 9.15 A72 72 0 0 0 8.00 78.00 L8 154 L34 154 L34.00 78.00 A46 46 0 0 1 66.55 34.01 Z" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linejoin="miter"/><path d="M126.00 78.00L152.00 78.00" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M34.00 78.00L8.00 78.00" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M96.43 0.73 L63.57 0.73 L71.48 37.90 L88.52 37.90 Z" fill="#C97D45"/><path d="M8.00 171.00L152.00 171.00" fill="none" stroke="#F4F2EC" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/></g></svg>

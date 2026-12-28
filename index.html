@@ -16,8 +16,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/maldon-high-street.webp" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -69,21 +68,10 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header site-header--transparent">
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Chelmer Structural home">
-        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <rect x="4" y="4" width="40" height="40" stroke="currentColor" stroke-width="1.75"/>
-  <path d="M11 25L24 13L37 25" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M15 25V37H33V25" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line class="accent-stroke" x1="24" y1="8" x2="24" y2="39" stroke-width="1.5"/>
-  <line class="accent-stroke" x1="18" y1="31" x2="30" y2="31" stroke-width="1.5"/>
-  <circle class="accent-fill" cx="24" cy="31" r="2.25"/>
-</svg>
-        <span class="brand-text">
-          <span class="brand-name">Chelmer Structural</span>
-          <span class="brand-sub">Essex Subsidence Surveys</span>
-        </span>
+      <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="crack-diagnosis-guide.html">Crack Guide</a>
@@ -117,53 +105,52 @@
 
   <main id="main-content">
 
-    <section class="hero-full">
-      <div class="hero-full__media">
-        <picture>
-    <source srcset="assets/maldon-high-street.webp" type="image/webp">
-    <img src="assets/maldon-high-street.jpg" alt="Historic Essex red-brick and rendered houses along Maldon High Street" width="1600" height="1067" loading="eager" fetchpriority="high">
-  </picture>
-      </div>
-      <div class="hero-full__scrim" aria-hidden="true"></div>
+    <section class="hero-home">
       <div class="container">
-        <div class="hero-full__content">
-          <div class="eyebrow">Essex Independent Structural Guidance</div>
-          <h1>Is that crack in your Essex home subsidence?</h1>
-          <p class="lead">
-            Most residential cracks on Essex London Clay are plaster shrinkage, thermal movement, or minor seasonal flexing. Before you pay for underpinning or panic over a survey note, get an independent diagnosis from a chartered structural engineer with no repair work to sell.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="contact.html">Request an Independent Survey</a>
-            <a class="btn btn-outline-light" href="crack-diagnosis-guide.html">Check BRE 251 Crack Widths</a>
+        <div class="hero-home__grid">
+          <div>
+            <div class="eyebrow">Independent Essex Structural Guidance</div>
+            <h1>Is that crack in your Essex home subsidence?</h1>
+            <p class="lead">
+              Most residential cracks on Essex London Clay are plaster shrinkage or seasonal flexing. Get an impartial diagnosis from a chartered structural engineer with no repair work to sell.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="contact.html">Request a Survey</a>
+              <a class="btn btn-outline-light" href="crack-diagnosis-guide.html">Check BRE 251 Crack Widths</a>
+            </div>
           </div>
-        </div>
 
-        <div class="hero-datum-strip" aria-label="2026 Essex subsidence benchmarks">
-          <div>
-            <div class="datum-item__val">13,000</div>
-            <div class="datum-item__label">UK domestic subsidence claims in Q3 2026 (ABI quarterly record)</div>
-          </div>
-          <div>
-            <div class="datum-item__val">&pound;20,000</div>
-            <div class="datum-item__label">Average UK subsidence claim in Q2 2026 (ABI)</div>
-          </div>
-          <div>
-            <div class="datum-item__val">&pound;625 to &pound;1,725</div>
-            <div class="datum-item__label">Typical independent structural survey range (Checkatrade)</div>
-          </div>
-          <div>
-            <div class="datum-item__val">0 repairs sold</div>
-            <div class="datum-item__label">Referrals go strictly to independent engineers and surveyors</div>
-          </div>
+          <figure class="hero-home__diagram">
+            <img src="assets/diagram-clay-subsidence-dark.svg" alt="Architectural cross-section showing London Clay seasonal shrinkage, mature tree root moisture extraction, shallow strip footings, and a stepped diagonal masonry crack" width="640" height="460" loading="eager" fetchpriority="high">
+            <figcaption>Typical Essex London Clay mechanism: summer moisture extraction beneath shallow strip footings pulls the corner downward, opening a stepped diagonal crack wider at the top.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
+
+    <div class="benchmark-strip" aria-label="2026 UK and Essex subsidence benchmarks">
+      <div class="container">
+        <div class="benchmark-strip__grid">
+          <div class="benchmark-item">
+            <div class="benchmark-item__val">13,000 claims</div>
+            <div class="benchmark-item__label">UK domestic subsidence claims in Q3 2026, an ABI quarterly record</div>
+          </div>
+          <div class="benchmark-item">
+            <div class="benchmark-item__val">&pound;20,000 average</div>
+            <div class="benchmark-item__label">Mean UK subsidence insurance claim value in Q2 2026 (ABI)</div>
+          </div>
+          <div class="benchmark-item">
+            <div class="benchmark-item__val">&pound;625 to &pound;1,725</div>
+            <div class="benchmark-item__label">Typical independent structural engineer survey range (Checkatrade)</div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <section class="section section--chalk">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
-            <div class="section-num">01</div>
             <div class="eyebrow">Why Essex Moves</div>
             <h2>London Clay shrinks in hot summers and swells in wet winters</h2>
           </div>
@@ -173,33 +160,41 @@
         </div>
 
         <div class="grid-asym" data-animate>
-          <div class="grid-2">
-            <div class="card">
-              <div class="card__tag">Pattern 01 / Stepped Diagonal</div>
-              <h3>Wider at the top than the bottom</h3>
-              <p>Cracks wider than 3 mm that step diagonally along mortar joints from window or door corners, visible both inside and outside, warrant a specific structural inspection.</p>
+          <div class="diagnostic-list">
+            <div class="diagnostic-row">
+              <div class="diagnostic-row__label">Stepped Diagonal</div>
+              <div>
+                <h3>Wider at the top than the bottom</h3>
+                <p>Cracks wider than <span class="mono">3 mm</span> that step diagonally along mortar joints from window or door corners, visible both inside and outside, warrant a specific structural inspection.</p>
+              </div>
             </div>
-            <div class="card">
-              <div class="card__tag">Pattern 02 / Sticking Doors</div>
-              <h3>Sudden seasonal binding</h3>
-              <p>Doors or casement windows that begin sticking in late August or September after a dry spell often point to moisture extraction beneath shallow foundations.</p>
+            <div class="diagnostic-row">
+              <div class="diagnostic-row__label">Sticking Doors</div>
+              <div>
+                <h3>Sudden seasonal binding</h3>
+                <p>Doors or casement windows that begin sticking in late August or September after a dry spell often point to moisture extraction beneath shallow foundations.</p>
+              </div>
             </div>
-            <div class="card">
-              <div class="card__tag">Pattern 03 / Hairline Plaster</div>
-              <h3>Usually non-structural</h3>
-              <p>Fine vertical cracks under 1 mm along plasterboard joins or above radiators are almost always drying shrinkage or normal thermal expansion, not foundation failure.</p>
+            <div class="diagnostic-row">
+              <div class="diagnostic-row__label">Hairline Plaster</div>
+              <div>
+                <h3>Usually non-structural</h3>
+                <p>Fine vertical cracks under <span class="mono">1 mm</span> along plasterboard joins or above radiators are almost always drying shrinkage or normal thermal expansion, not foundation failure.</p>
+              </div>
             </div>
-            <div class="card">
-              <div class="card__tag">Pattern 04 / Drains &amp; Trees</div>
-              <h3>Water loss or washout</h3>
-              <p>In Essex clay, mature oak, willow, and poplar roots pull moisture from the soil. In sandy pockets around Colchester or Southend, leaking Victorian drains wash fines away.</p>
+            <div class="diagnostic-row">
+              <div class="diagnostic-row__label">Drains &amp; Trees</div>
+              <div>
+                <h3>Water loss or washout</h3>
+                <p>In Essex clay, mature oak, willow, and poplar roots pull moisture from the soil. In sandy pockets around Colchester or Southend, leaking Victorian drains wash fines away.</p>
+              </div>
             </div>
           </div>
 
           <figure class="photo-frame">
             <picture>
     <source srcset="assets/colchester-mount-house.webp" type="image/webp">
-    <img src="assets/colchester-mount-house.jpg" alt="Georgian and Victorian white-brick house in Colchester showing traditional masonry and sash windows" width="1600" height="1196" loading="lazy" decoding="async">
+    <img src="assets/colchester-mount-house.jpg" alt="Georgian and Victorian white-brick house in Colchester showing traditional masonry and sash windows" width="1600" height="1196" loading="eager" decoding="async">
   </picture>
             <figcaption>Period brickwork in Colchester, Essex. Older shallow strip foundations respond more quickly to clay moisture changes than modern trench-fill footings.</figcaption>
           </figure>
@@ -211,7 +206,6 @@
       <div class="container">
         <div class="section-header" data-animate>
           <div>
-            <div class="section-num">02</div>
             <div class="eyebrow">BRE Digest 251 Scale</div>
             <h2>Measure the crack width before calling anyone</h2>
           </div>
@@ -288,7 +282,6 @@
       <div class="container">
         <div class="grid-asym" data-animate>
           <div>
-            <div class="section-num">03</div>
             <div class="eyebrow">What You Actually Receive</div>
             <h2>Why independent engineers beat free repair quotes</h2>
             <p class="lead">
@@ -307,7 +300,7 @@
 
           <aside class="datum-sheet" aria-label="Illustrative structural assessment report excerpt">
             <div class="datum-sheet__top">
-              <span>DATUM SHEET // REF: CS-EX-041</span>
+              <span>SAMPLE REPORT &middot; REF: CS-EX-041</span>
               <span class="datum-sheet__badge">ILLUSTRATIVE EXAMPLE</span>
             </div>
             <div class="datum-sheet__body">
@@ -343,7 +336,6 @@
       <div class="container">
         <div class="section-header" data-animate>
           <div>
-            <div class="section-num">04</div>
             <div class="eyebrow">Essex Town Coverage</div>
             <h2>Local geology changes across the county</h2>
           </div>
@@ -352,62 +344,48 @@
           </p>
         </div>
 
-        <div class="grid-towns" data-animate>
-          <a class="card card--interactive" href="subsidence-survey-chelmsford.html">
-            <div>
-              <div class="card__tag">CM1 / CM2 / CM3</div>
-              <h3>Chelmsford</h3>
-              <p>Chelmer valley alluvial pockets beside high-plasticity London Clay in Springfield, Galleywood, and Great Baddow.</p>
-            </div>
-            <span class="card__link">Chelmsford guide &rarr;</span>
+        <div class="county-index" data-animate>
+          <a class="county-index__row" href="subsidence-survey-chelmsford.html">
+            <span class="county-index__postcode">CM1, CM2, CM3</span>
+            <span class="county-index__town">Chelmsford</span>
+            <span class="county-index__soil">Chelmer valley alluvial gravels beside high-plasticity London Clay in Springfield, Galleywood, and Great Baddow.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-colchester.html">
-            <div>
-              <div class="card__tag">CO1 to CO4</div>
-              <h3>Colchester</h3>
-              <p>Victorian terraces in New Town and Lexden over mixed London Clay and glacial gravel terraces where drain leaks matter.</p>
-            </div>
-            <span class="card__link">Colchester guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-colchester.html">
+            <span class="county-index__postcode">CO1 to CO4</span>
+            <span class="county-index__town">Colchester</span>
+            <span class="county-index__soil">Victorian terraces in New Town and Lexden over mixed London Clay and glacial gravel terraces where drain leaks matter.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-southend-on-sea.html">
-            <div>
-              <div class="card__tag">SS0 to SS9</div>
-              <h3>Southend-on-Sea</h3>
-              <p>Estuary-facing clay slopes in Leigh-on-Sea, Chalkwell, and Westcliff with bay-fronted Edwardian villas.</p>
-            </div>
-            <span class="card__link">Southend guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-southend-on-sea.html">
+            <span class="county-index__postcode">SS0 to SS3, SS9</span>
+            <span class="county-index__town">Southend-on-Sea</span>
+            <span class="county-index__soil">Estuary-facing clay slopes in Leigh-on-Sea, Chalkwell, and Westcliff with bay-fronted Edwardian villas.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-brentwood.html">
-            <div>
-              <div class="card__tag">CM13 / CM14 / CM15</div>
-              <h3>Brentwood</h3>
-              <p>Claygate Beds and London Clay ridges in Shenfield, Hutton, and Warley with large mature garden oaks.</p>
-            </div>
-            <span class="card__link">Brentwood guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-brentwood.html">
+            <span class="county-index__postcode">CM13, CM14, CM15</span>
+            <span class="county-index__town">Brentwood</span>
+            <span class="county-index__soil">Claygate Beds and London Clay ridges in Shenfield, Hutton, and Warley with large mature garden oaks.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-loughton-epping.html">
-            <div>
-              <div class="card__tag">IG10 / CM16</div>
-              <h3>Loughton &amp; Epping</h3>
-              <p>High-shrinkage clay bordering Epping Forest woodland, where protected trees and shallow period footings meet.</p>
-            </div>
-            <span class="card__link">Loughton &amp; Epping guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-loughton-epping.html">
+            <span class="county-index__postcode">IG10, CM16</span>
+            <span class="county-index__town">Loughton &amp; Epping</span>
+            <span class="county-index__soil">London Clay slopes bordering Epping Forest where protected oak and hornbeam roots drive seasonal movement.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-basildon-billericay.html">
-            <div>
-              <div class="card__tag">SS11 to SS16</div>
-              <h3>Basildon &amp; Billericay</h3>
-              <p>Post-war new-town housing estates on heavy clay alongside Billericay ridge properties and 1970s extensions.</p>
-            </div>
-            <span class="card__link">Basildon &amp; Billericay guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-basildon-billericay.html">
+            <span class="county-index__postcode">SS11 to SS16</span>
+            <span class="county-index__town">Basildon &amp; Billericay</span>
+            <span class="county-index__soil">Deep south-central Essex London Clay beneath post-war strip foundations and wooded Billericay ridge plots.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
-          <a class="card card--interactive" href="subsidence-survey-harlow.html">
-            <div>
-              <div class="card__tag">CM17 to CM20</div>
-              <h3>Harlow</h3>
-              <p>Chalky boulder clay, glacial gravel and London Clay beneath New Town terraces and older homes in Old Harlow.</p>
-            </div>
-            <span class="card__link">Harlow guide &rarr;</span>
+          <a class="county-index__row" href="subsidence-survey-harlow.html">
+            <span class="county-index__postcode">CM17 to CM20</span>
+            <span class="county-index__town">Harlow</span>
+            <span class="county-index__soil">Lowestoft boulder clay and glacial sand over London Clay across Mark Hall, Old Harlow, and Harlow Common.</span>
+            <span class="county-index__cta">Read guide &rarr;</span>
           </a>
         </div>
       </div>
@@ -464,19 +442,8 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a class="brand-link" href="index.html" style="color: var(--chalk);">
-            <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <rect x="4" y="4" width="40" height="40" stroke="currentColor" stroke-width="1.75"/>
-  <path d="M11 25L24 13L37 25" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M15 25V37H33V25" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line class="accent-stroke" x1="24" y1="8" x2="24" y2="39" stroke-width="1.5"/>
-  <line class="accent-stroke" x1="18" y1="31" x2="30" y2="31" stroke-width="1.5"/>
-  <circle class="accent-fill" cx="24" cy="31" r="2.25"/>
-</svg>
-            <span class="brand-text">
-              <span class="brand-name">Chelmer Structural</span>
-              <span class="brand-sub">Essex Subsidence Surveys</span>
-            </span>
+          <a class="brand-link" href="index.html" aria-label="Chelmer Structural Home">
+            <img class="brand-logo brand-logo--footer" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="169" height="48">
           </a>
           <p class="footer-disclosure">
             Chelmer Structural is an independent diagnostic guide and survey referral service for Essex homeowners and property buyers. We connect enquiries with independent chartered structural engineers and building surveyors who do not sell underpinning or resin injection.
@@ -525,8 +492,7 @@
       <div class="footer-bottom">
         <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
         <div class="footer-credits">
-          Photography: Wikimedia Commons (CC BY-SA 2.0 / 4.0) by Peter Stack, PeterSouthEast99, David Howard, Smb1001, and Acabashi.
-        </div>
+          Selected Essex photography (Colchester, Epping, Moreton): Wikimedia Commons (CC BY-SA 2.0 / 4.0).</div>
       </div>
     </div>
   </footer>
