@@ -67,3 +67,7 @@ Summary: Shrinkable clay bordering Epping Forest, Buckhurst Hill, Theydon Bois, 
 URL: https://chelmerstructural.co.uk/subsidence-survey-basildon-billericay.html
 Summary: Deep south-central Essex London Clay across Billericay, Basildon, Wickford, Pitsea, and Laindon.
 
+### Harlow Subsidence Survey (CM17 to CM20)
+URL: https://chelmerstructural.co.uk/subsidence-survey-harlow.html
+Summary: Lowestoft boulder clay, glacial gravel and London Clay across Harlow New Town and Old Harlow, with checks for trees, drains and post-war housing.
+Details: BGS records show alternating boulder clay and glacial sand and gravel in Harlow, London Clay near Harlow Common and Potter Street, and alluvium in the Stort valley. The guide covers 1950s Mark Hall terraces, older Churchgate Street buildings, and Harlow Council rules for protected and council-owned trees.
