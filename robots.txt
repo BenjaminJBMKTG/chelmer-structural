@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chelmerstructural.co.uk/sitemap.xml
+Sitemap: https://www.chelmerstructural.co.uk/sitemap.xml
