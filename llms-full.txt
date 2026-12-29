@@ -71,3 +71,7 @@ Summary: Deep south-central Essex London Clay across Billericay, Basildon, Wickf
 URL: https://www.chelmerstructural.co.uk/subsidence-survey-harlow
 Summary: Lowestoft boulder clay, glacial gravel and London Clay across Harlow New Town and Old Harlow, with checks for trees, drains and post-war housing.
 Details: BGS records show alternating boulder clay and glacial sand and gravel in Harlow, London Clay near Harlow Common and Potter Street, and alluvium in the Stort valley. The guide covers 1950s Mark Hall terraces, older Churchgate Street buildings, and Harlow Council rules for protected and council-owned trees.
+
+### Leaking Drain Subsidence in Essex
+URL: https://www.chelmerstructural.co.uk/leaking-drains-subsidence-essex
+Summary: How leaking underground drains cause fine-particle washout in Essex glacial sands and gravels or bearing-capacity softening and localised heave on London Clay, covering pre-1970 salt-glazed clay pipes, 1950s to 1970s pitch fibre pipes, and CCTV drain surveys alongside independent structural engineer inspections.
