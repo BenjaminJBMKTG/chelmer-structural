@@ -9,10 +9,10 @@
 ## BRE Digest 251 Crack Width Categories
 - Category 0 (< 0.1 mm): Hairline plaster marks, cosmetic.
 - Category 1 (0.1 to 1 mm): Fine internal cracks, monitor with dated photos.
-- Category 2 (1 to 5 mm): Slight damage; doors may stick; consider independent engineer inspection if new or diagonal.
-- Category 3 (5 to 15 mm): Moderate damage; book independent structural engineer survey and check drains promptly.
-- Category 4 (15 to 25 mm): Severe distortion; prompt chartered engineer assessment required.
-- Category 5 (> 25 mm): Very severe structural instability; urgent assessment required.
+- Category 2 (1 to 5 mm): Noticeable cracks; doors or windows can begin to catch; consider independent engineer inspection if new or diagonal.
+- Category 3 (5 to 15 mm): Wider cracks that can let in weather; book independent structural engineer survey and check drains promptly.
+- Category 4 (15 to 25 mm): Wide cracks with clear distortion; prompt chartered engineer assessment required.
+- Category 5 (> 25 mm): Very wide cracking, where the wall may be unstable; urgent assessment required.
 
 ## All Published Guides
 ### Chelmer Structural Home
@@ -79,3 +79,7 @@ Summary: How leaking underground drains cause fine-particle washout in Essex gla
 ### Buying a House With Subsidence in Essex
 URL: https://www.chelmerstructural.co.uk/buying-house-with-subsidence-essex-checklist
 Summary: Printable pre-exchange checklist for buyers of Essex houses with previous structural movement. Covers engineer reports and certificates of structural adequacy, crack-monitoring records, CCTV drain surveys, felled trees and clay heave, underpinning guarantees, building control sign-off, TA6 property information form answers, and the difference between London Clay and gravels. Buyers are directed to the seller, their solicitor or their insurer for insurance questions.
+
+### Crack Monitoring Sheet for Essex Homes
+URL: https://www.chelmerstructural.co.uk/crack-monitoring-sheet-essex
+Summary: Main page for monitoring a crack over time. Offers a downloadable A4 PDF of a blank crack-monitoring sheet, an Excel workbook and CSV with date, crack reference, location, width in mm and notes, and a chart of width over time per crack. A browser checker matches a width in mm to BRE Digest 251 categories 0 to 5, with the note that width alone is not a diagnosis. Explains crack-width gauges, tell-tale monitors, pencil marks, measuring at the same points, seasonal London Clay movement, and when to get an inspection. The sheet and spreadsheet may be reused under CC BY 4.0 with credit to Chelmer Structural.
