@@ -56,6 +56,7 @@
         <a href="/areas-covered">Essex Areas</a>
         <a class="nav-cta" href="/contact" aria-current="page">Request a Survey</a>
       </nav>
+      <a class="header-mobile-cta" href="/contact">Request a survey</a>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <line x1="2" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.75"/>
@@ -100,11 +101,13 @@
                 <div class="form-field">
                   <label for="full-name">Your name</label>
                   <input id="full-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sarah Clarke">
+                  <p class="field-error" id="full-name-error" hidden></p>
                 </div>
 
                 <div class="form-field">
                   <label for="email">Email address</label>
                   <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.co.uk">
+                  <p class="field-error" id="email-error" hidden></p>
                 </div>
               </div>
 
@@ -112,6 +115,7 @@
                 <div class="form-field">
                   <label for="postcode">Essex postcode and town</label>
                   <input id="postcode" name="postcode" type="text" required placeholder="e.g. CM2 8AB, Chelmsford">
+                  <p class="field-error" id="postcode-error" hidden></p>
                 </div>
 
                 <div class="form-field">
@@ -125,18 +129,21 @@
                     <option value="Listed or timber-framed period property">Listed or timber-framed period property</option>
                     <option value="Pre-purchase enquiry (buying a property)">Pre-purchase enquiry (buying a property)</option>
                   </select>
+                  <p class="field-error" id="property-type-error" hidden></p>
                 </div>
               </div>
 
               <div class="form-field">
                 <label for="issue-summary">Describe the cracks or movement (location, approximate width in mm, and when you noticed them)</label>
                 <textarea id="issue-summary" name="message" required placeholder="Example: Stepped diagonal crack around 4 mm wide above the rear bay window, wider at the top, visible inside and outside. Mature oak tree roughly 8 m away."></textarea>
+                  <p class="field-error" id="issue-summary-error" hidden></p>
               </div>
 
               <label class="form-checkbox">
-                <input type="checkbox" name="referral_disclosure_ack" required>
+                <input id="referral-disclosure-ack" type="checkbox" name="referral_disclosure_ack" required>
                 <span>I understand Chelmer Structural is an independent referral service (not an underpinning contractor or insurance claims handler), may receive a referral fee from the independent engineer who accepts this enquiry, and will pass my details on so they can quote directly.</span>
               </label>
+              <p class="field-error" id="referral-disclosure-ack-error" hidden></p>
 
               <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0">
                 <label for="company-url">Leave this field empty</label>
@@ -242,6 +249,7 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <script src="/contact-validation.js" defer></script>
   <script src="/ab-leads.js" data-site="chelmer-structural" defer></script>
 </body>
 </html>

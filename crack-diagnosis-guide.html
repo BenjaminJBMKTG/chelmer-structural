@@ -69,6 +69,7 @@
         <a href="/areas-covered">Essex Areas</a>
         <a class="nav-cta" href="/contact">Request a Survey</a>
       </nav>
+      <a class="header-mobile-cta" href="/contact">Request a survey</a>
       <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <line x1="2" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.75"/>
@@ -141,39 +142,39 @@
         </div>
 
         <div class="data-table-wrap" data-animate>
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Movement type</th>
-                <th>Typical appearance</th>
-                <th>Where it appears</th>
-                <th>Seasonal change?</th>
+          <table role="table" class="data-table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader">Movement type</th>
+                <th role="columnheader">Typical appearance</th>
+                <th role="columnheader">Where it appears</th>
+                <th role="columnheader">Seasonal change?</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td><strong>Clay Subsidence</strong></td>
-                <td>Diagonal stepped cracks following mortar joints, wider at top than bottom, often &gt; 3 mm, visible inside and out.</td>
-                <td>Corners of windows, doors, bay windows, or where an extension meets the original house.</td>
-                <td>Yes. Opens wider in late summer/autumn; partly closes in winter.</td>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <td role="cell" data-label="Movement type"><strong>Clay Subsidence</strong></td>
+                <td role="cell" data-label="Typical appearance">Diagonal stepped cracks following mortar joints, wider at top than bottom, often &gt; 3 mm, visible inside and out.</td>
+                <td role="cell" data-label="Where it appears">Corners of windows, doors, bay windows, or where an extension meets the original house.</td>
+                <td role="cell" data-label="Seasonal change?">Yes. Opens wider in late summer/autumn; partly closes in winter.</td>
               </tr>
-              <tr>
-                <td><strong>Historic Settlement</strong></td>
-                <td>Older cracks painted or repointed over decades ago that no longer widen.</td>
-                <td>Victorian and Edwardian terraces, chimneys, and older load-bearing walls.</td>
-                <td>No. Stable across seasons once initial consolidation finished.</td>
+              <tr role="row">
+                <td role="cell" data-label="Movement type"><strong>Historic Settlement</strong></td>
+                <td role="cell" data-label="Typical appearance">Older cracks painted or repointed over decades ago that no longer widen.</td>
+                <td role="cell" data-label="Where it appears">Victorian and Edwardian terraces, chimneys, and older load-bearing walls.</td>
+                <td role="cell" data-label="Seasonal change?">No. Stable across seasons once initial consolidation finished.</td>
               </tr>
-              <tr>
-                <td><strong>Thermal / Plaster Shrinkage</strong></td>
-                <td>Hairline (&lt; 1 mm) straight vertical or horizontal lines in skim plaster only.</td>
-                <td>Plasterboard joints, ceiling-wall junctions, above radiators, newly plastered rooms.</td>
-                <td>Minor opening in winter when central heating dries rooms out.</td>
+              <tr role="row">
+                <td role="cell" data-label="Movement type"><strong>Thermal / Plaster Shrinkage</strong></td>
+                <td role="cell" data-label="Typical appearance">Hairline (&lt; 1 mm) straight vertical or horizontal lines in skim plaster only.</td>
+                <td role="cell" data-label="Where it appears">Plasterboard joints, ceiling-wall junctions, above radiators, newly plastered rooms.</td>
+                <td role="cell" data-label="Seasonal change?">Minor opening in winter when central heating dries rooms out.</td>
               </tr>
-              <tr>
-                <td><strong>Lintel Failure</strong></td>
-                <td>Horizontal crack directly above a window head, sometimes with brick soldier courses dropping slightly.</td>
-                <td>Directly over replacement uPVC windows where no steel lintel was fitted.</td>
-                <td>No. Progresses gradually due to load, not soil moisture.</td>
+              <tr role="row">
+                <td role="cell" data-label="Movement type"><strong>Lintel Failure</strong></td>
+                <td role="cell" data-label="Typical appearance">Horizontal crack directly above a window head, sometimes with brick soldier courses dropping slightly.</td>
+                <td role="cell" data-label="Where it appears">Directly over replacement uPVC windows where no steel lintel was fitted.</td>
+                <td role="cell" data-label="Seasonal change?">No. Progresses gradually due to load, not soil moisture.</td>
               </tr>
             </tbody>
           </table>
@@ -191,58 +192,58 @@
         </div>
 
         <div class="bre-table-wrap" data-animate>
-          <table class="bre-table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Damage class</th>
-                <th>Typical width</th>
-                <th>Visual scale</th>
-                <th>Practical meaning</th>
+          <table role="table" class="bre-table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader">Category</th>
+                <th role="columnheader">Damage class</th>
+                <th role="columnheader">Typical width</th>
+                <th role="columnheader">Visual scale</th>
+                <th role="columnheader">Practical meaning</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td class="mono">Cat 0</td>
-                <td>Negligible</td>
-                <td class="mono">&lt; 0.1 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--0"></span></td>
-                <td>Hairline surface cracks only. Cosmetic.</td>
+            <tbody role="rowgroup">
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 0</td>
+                <td role="cell" data-label="Damage class">Negligible</td>
+                <td class="mono" role="cell" data-label="Typical width">&lt; 0.1 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--0"></span></td>
+                <td role="cell" data-label="Practical meaning">Hairline surface cracks only. Cosmetic.</td>
               </tr>
-              <tr>
-                <td class="mono">Cat 1</td>
-                <td>Very Slight</td>
-                <td class="mono">0.1 to 1 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--1"></span></td>
-                <td>Fine internal cracks easily filled during normal redecoration.</td>
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 1</td>
+                <td role="cell" data-label="Damage class">Very Slight</td>
+                <td class="mono" role="cell" data-label="Typical width">0.1 to 1 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--1"></span></td>
+                <td role="cell" data-label="Practical meaning">Fine internal cracks easily filled during normal redecoration.</td>
               </tr>
-              <tr>
-                <td class="mono">Cat 2</td>
-                <td>Slight</td>
-                <td class="mono">1 to 5 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--2"></span></td>
-                <td>Cracks easily filled; external repointing may be required; doors/windows may stick slightly.</td>
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 2</td>
+                <td role="cell" data-label="Damage class">Slight</td>
+                <td class="mono" role="cell" data-label="Typical width">1 to 5 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--2"></span></td>
+                <td role="cell" data-label="Practical meaning">Cracks easily filled; external repointing may be required; doors/windows may stick slightly.</td>
               </tr>
-              <tr>
-                <td class="mono">Cat 3</td>
-                <td>Moderate</td>
-                <td class="mono">5 to 15 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--3"></span></td>
-                <td>External brickwork needs opening up and repair; service pipes may fracture; weather-tightness impaired.</td>
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 3</td>
+                <td role="cell" data-label="Damage class">Moderate</td>
+                <td class="mono" role="cell" data-label="Typical width">5 to 15 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--3"></span></td>
+                <td role="cell" data-label="Practical meaning">External brickwork needs opening up and repair; service pipes may fracture; weather-tightness impaired.</td>
               </tr>
-              <tr>
-                <td class="mono">Cat 4</td>
-                <td>Severe</td>
-                <td class="mono">15 to 25 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--4"></span></td>
-                <td>Extensive repair work breaking out and replacing sections of wall; window/door frames distorted.</td>
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 4</td>
+                <td role="cell" data-label="Damage class">Severe</td>
+                <td class="mono" role="cell" data-label="Typical width">15 to 25 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--4"></span></td>
+                <td role="cell" data-label="Practical meaning">Extensive repair work breaking out and replacing sections of wall; window/door frames distorted.</td>
               </tr>
-              <tr>
-                <td class="mono">Cat 5</td>
-                <td>Very Severe</td>
-                <td class="mono">&gt; 25 mm</td>
-                <td class="crack-bar-cell"><span class="crack-bar crack-bar--5"></span></td>
-                <td>Major structural repair with partial or complete rebuilding; walls lean dangerously.</td>
+              <tr role="row">
+                <td class="mono" role="cell" data-label="Category">Cat 5</td>
+                <td role="cell" data-label="Damage class">Very Severe</td>
+                <td class="mono" role="cell" data-label="Typical width">&gt; 25 mm</td>
+                <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--5"></span></td>
+                <td role="cell" data-label="Practical meaning">Major structural repair with partial or complete rebuilding; walls lean dangerously.</td>
               </tr>
             </tbody>
           </table>
