@@ -140,8 +140,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ochre);
   margin-bottom: var(--space-3);
 }
@@ -591,8 +589,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ochre);
   padding-bottom: var(--space-3);
   margin-bottom: var(--space-4);
@@ -614,8 +610,6 @@ p:last-child { margin-bottom: 0; }
 .fact-sheet__row dt {
   font-size: 0.76rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
   color: var(--ink-muted);
   margin-bottom: 0.2rem;
 }
@@ -821,8 +815,6 @@ p:last-child { margin-bottom: 0; }
 .diagnostic-row__label {
   font-size: 0.78rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--ochre);
 }
 
@@ -966,8 +958,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.74rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--ochre);
   margin-bottom: var(--space-3);
 }
@@ -1004,8 +994,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--ink-muted);
   background: var(--flint);
   padding: 0.9rem 1rem;
@@ -1051,7 +1039,6 @@ p:last-child { margin-bottom: 0; }
   gap: 0.75rem;
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  letter-spacing: 0.06em;
   border-bottom: 1px solid var(--border-dark);
 }
 .datum-sheet__badge {
@@ -1061,7 +1048,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
 }
 .datum-sheet__body {
   padding: 1.45rem 1.35rem;
@@ -1080,8 +1066,6 @@ p:last-child { margin-bottom: 0; }
   display: block;
   font-size: 0.7rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
   color: var(--ink-subtle);
   margin-bottom: 0.2rem;
 }
@@ -1101,8 +1085,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--ochre);
   margin-bottom: 0.25rem;
 }
@@ -1135,8 +1117,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--ink-muted);
   background: var(--flint);
   padding: 0.85rem 1rem;
@@ -1377,8 +1357,6 @@ p:last-child { margin-bottom: 0; }
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ochre-light);
   margin-bottom: var(--space-4);
 }
@@ -1455,4 +1433,235 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+
+/* ==========================================================================
+   AI-look pass: sentence-case labels, BRE table hero, monitoring sheet
+   ========================================================================== */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Labels that were uppercase now read as ordinary sentence-case labels */
+.fact-sheet__title,
+.card__tag,
+.diagnostic-row__label {
+  font-size: 0.9rem;
+}
+.fact-sheet__row dt { font-size: 0.86rem; }
+.footer-col h4 {
+  font-size: 0.95rem;
+  color: var(--chalk);
+}
+
+/* Single-column layouts once the house photos were removed */
+.grid-asym:not(:has(> :nth-child(2))) { grid-template-columns: minmax(0, 1fr); }
+.grid-asym:not(:has(> :nth-child(2))) > .diagnostic-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 4vw, 3.5rem);
+}
+.hero-split__grid:not(:has(> :nth-child(2))) { grid-template-columns: minmax(0, 1fr); }
+.hero-split__grid:not(:has(> :nth-child(2))) > div { max-width: 72ch; }
+@media (max-width: 720px) {
+  .grid-asym:not(:has(> :nth-child(2))) > .diagnostic-list { grid-template-columns: 1fr; }
+}
+
+/* Homepage hero: BRE Digest 251 table as the main visual */
+.hero-home__grid {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+}
+.hero-bre {
+  background: var(--paper);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--slate);
+}
+.hero-bre__title {
+  margin: 0;
+  padding: 1rem 1.25rem 0.9rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--border-light);
+}
+.hero-bre__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.hero-bre__table th,
+.hero-bre__table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.7rem 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+}
+.hero-bre__table thead th {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: var(--flint);
+}
+.hero-bre__table tbody th {
+  font-weight: 600;
+  color: var(--slate);
+  white-space: nowrap;
+  width: 1%;
+}
+.hero-bre__table tbody td.mono {
+  white-space: nowrap;
+  color: var(--ink);
+  width: 1%;
+}
+.hero-bre__table tbody td { color: var(--ink-body); }
+.hero-bre__note {
+  margin: 0;
+  padding: 0.85rem 1.25rem 1rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  max-width: none;
+}
+.hero-bre__note a { color: var(--slate); text-underline-offset: 0.2em; }
+
+@media (max-width: 960px) {
+  .hero-home__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .hero-bre__title,
+  .hero-bre__table th,
+  .hero-bre__table td,
+  .hero-bre__note { padding-left: 0.85rem; padding-right: 0.85rem; }
+  .hero-bre__table { font-size: 0.86rem; }
+  .hero-bre__table th, .hero-bre__table td { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+}
+
+/* One plain sentence replacing the four-column trust strip */
+.service-note {
+  background: var(--flint);
+  border-bottom: 1px solid var(--border-light);
+  padding: 1.1rem 0;
+}
+.service-note p {
+  margin: 0;
+  max-width: 90ch;
+  font-size: 0.97rem;
+  line-height: 1.55;
+  color: var(--ink-body);
+}
+
+/* Printable blank crack-monitoring sheet */
+.monitor-sheet {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  padding: 1.35rem 1.35rem 1.2rem;
+}
+.monitor-sheet__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+.monitor-sheet__title,
+.section--slate .monitor-sheet__title {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+.section--slate .monitor-sheet p { color: var(--ink-muted); }
+.monitor-sheet__print {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.86rem;
+}
+.monitor-sheet__intro {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+.monitor-sheet__fields {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+.monitor-sheet__fields p {
+  margin: 0;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 0.3rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+.monitor-sheet__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.86rem;
+}
+.monitor-sheet__table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--flint);
+  border: 1px solid var(--border-strong);
+  padding: 0.5rem 0.6rem;
+}
+.monitor-sheet__table td {
+  border: 1px solid var(--border-strong);
+  height: 2.4rem;
+  padding: 0.4rem 0.6rem;
+}
+.monitor-sheet__table th:nth-child(1),
+.monitor-sheet__table td:nth-child(1) { width: 18%; }
+.monitor-sheet__table th:nth-child(2),
+.monitor-sheet__table td:nth-child(2) { width: 30%; }
+.monitor-sheet__table th:nth-child(3),
+.monitor-sheet__table td:nth-child(3) { width: 18%; }
+.monitor-sheet__note {
+  margin: 0.9rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+/* Chelmsford note on the homepage */
+.local-note {
+  margin-top: var(--space-10);
+  max-width: 72ch;
+}
+.local-note h3 { margin-bottom: var(--space-3); }
+.local-note a { color: var(--slate); text-underline-offset: 0.2em; }
+
+@media print {
+  @page { size: A4 portrait; margin: 16mm; }
+  .site-header,
+  .mobile-drawer,
+  .skip-link,
+  .site-footer,
+  main > *:not(:has(.monitor-sheet)),
+  main > :has(.monitor-sheet) .grid-asym > *:not(.monitor-sheet) { display: none !important; }
+  main > :has(.monitor-sheet) { padding: 0 !important; background: #FFFFFF !important; }
+  main > :has(.monitor-sheet) .grid-asym { display: block !important; }
+  .monitor-sheet__intro { max-width: none; }
+  .monitor-sheet {
+    width: 100%;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+  }
+  .monitor-sheet__print { display: none; }
+  .monitor-sheet__title { font-size: 18pt; }
+  .monitor-sheet__table td { height: 11mm; }
+  .monitor-sheet__table th { background: #F4F5F6 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .monitor-sheet__fields p { min-height: 9mm; }
+  a[href]::after { content: none !important; }
 }
