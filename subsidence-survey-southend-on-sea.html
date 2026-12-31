@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -88,7 +87,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -123,19 +122,18 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <a href="/areas-covered">Essex Areas</a> <span>/</span> <span>Southend-on-Sea</span>
         </nav>
-        <div class="hero-split__grid">
+        <div class="split">
           <div>
-            <div class="eyebrow-postcodes"><span class="postcode-pill">SS0, SS1, SS2, SS3, SS9</span></div>
             <h1>Independent subsidence surveys in Southend-on-Sea</h1>
             <p class="lead">Southend-on-Sea, Leigh-on-Sea, Chalkwell, and Westcliff combine estuarine London Clay slopes with high concentrations of bay-fronted Edwardian and inter-war villas. An independent structural engineer tells you whether bay cracking or sloping floors are active clay subsidence or decades-old historic movement.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Southend-on-Sea Survey</a>
-              <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
+              <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
             </div>
           </div>
           <aside class="fact-sheet" aria-label="Southend-on-Sea geology and housing reference">
@@ -143,7 +141,7 @@
             <dl class="fact-sheet__list">
               <div class="fact-sheet__row">
                 <dt>Postcodes covered</dt>
-                <dd class="mono">SS0, SS1, SS2, SS3, SS9</dd>
+                <dd class="mono reading">SS0, SS1, SS2, SS3, SS9</dd>
               </div>
               <div class="fact-sheet__row">
                 <dt>Primary subsoil</dt>
@@ -155,7 +153,7 @@
               </div>
               <div class="fact-sheet__row">
                 <dt>Typical survey fee</dt>
-                <dd><span class="mono">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
+                <dd><span class="mono reading">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
               </div>
             </dl>
           </aside>
@@ -163,13 +161,13 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="split" data-animate>
           <div class="prose-narrow">
 <h2>Thames estuary London Clay and brickearth pockets</h2>
             <p>Much of the Southend borough sits on London Clay capped in places by head deposits and brickearth. Properties along the sloping streets of Leigh-on-Sea, Chalkwell, and Westcliff face both summer clay desiccation and downslope drainage runoff, while flatter areas in Thorpe Bay and Shoeburyness see frequent bay-window and extension differential movement.</p>
-            <h3 style="margin-top: var(--space-8);">Common Southend-on-Sea housing patterns engineers inspect</h3>
+            <h3>Common Southend-on-Sea housing patterns engineers inspect</h3>
             <ul class="check-list">
               <li>Leigh-on-Sea and Chalkwell Edwardian villas: two-storey front bays moving slightly independently of the main elevation.</li>
               <li>Westcliff and Prittlewell Victorian terraces: older clay drainage runs beneath narrow side alleys and rear yards.</li>
@@ -177,7 +175,7 @@
             </ul>
           </div>
 
-          <aside class="card">
+          <aside class="card card--places">
             <div class="card__tag">Localities covered (SS0, SS1, SS2, SS3, SS9)</div>
             <h3>Neighbourhoods across Southend-on-Sea</h3>
             <p>Independent structural engineer referrals cover Southend-on-Sea and surrounding villages, including:</p>
@@ -196,40 +194,42 @@
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="grid-2" data-animate>
-          <div class="card">
-            <div class="card__tag">Common false alarms in Southend-on-Sea</div>
+        <div class="rows" data-animate>
+          <div class="row">
+            <div>Common false alarms in Southend-on-Sea</div>
             <h3>Cracks that look like subsidence but usually are not</h3>
+            <div>
             <ul class="check-list">
               <li>Timber floor joist bounce or slight slope in 1900s villas caused by undersized joists or old beetle activity rather than foundation drop.</li>
               <li>External cement render crazing in coastal exposure where salt air and thermal cycling crack brittle render coats.</li>
               <li>Wall-tie corrosion in 1930s coastal cavity walls, which produces horizontal bed-joint cracking every few brick courses.</li>
             </ul>
+            </div>
           </div>
 
-          <div class="card">
-            <div class="card__tag">2026 cost &amp; independence reminder</div>
+          <div class="row">
+            <div>2026 cost &amp; independence reminder</div>
             <h3>What an independent Southend-on-Sea survey costs</h3>
+            <div>
             <p>
               Specific chartered structural engineer inspections typically cost &pound;625 to &pound;1,725 (average &pound;1,175, Checkatrade). By contrast, ABI reported that the average UK domestic subsidence claim reached &pound;20,000 in Q2 2026.
             </p>
             <p>
               An impartial engineer gives you a BRE Digest 251 classification, likely cause, and practical next steps without trying to sell underpinning. We do not handle insurance claims.
             </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack" data-animate>
-<h2>Frequently asked questions</h2>
-        </div>
-
-        <div class="faq-list" data-animate>
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <div class="faq-list" data-animate>
           <details>
             <summary>How do I tell wall-tie corrosion from subsidence in Southend-on-Sea?</summary>
             <p>Wall-tie failure creates regular horizontal cracks following mortar beds every 4 to 6 courses, often with slight outward wall bulge. Clay subsidence typically forms diagonal stepped cracks tapering wider at the top around openings.</p>
@@ -239,12 +239,17 @@
             <p>No. Many cracks in Leigh-on-Sea are minor BRE Category 1 or 2 historic bay movement. An independent engineer report clarifies the actual cause before you make assumptions.</p>
           </details>
         </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="cta-row" style="margin-top: var(--space-10);">
+    <section class="section closing closing--links">
+      <div class="container closing-text">
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Southend-on-Sea Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-basildon-billericay">Basildon & Billericay</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-chelmsford">Chelmsford</a>
-          <a class="btn btn-outline-dark" href="/crack-diagnosis-guide">BRE 251 Crack Guide</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-basildon-billericay">Basildon & Billericay</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-chelmsford">Chelmsford</a>
+          <a class="btn btn-quiet" href="/crack-diagnosis-guide">BRE 251 Crack Guide</a>
         </div>
       </div>
     </section>
@@ -308,7 +313,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

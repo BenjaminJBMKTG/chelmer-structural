@@ -20,6 +20,14 @@
     });
   }
 
+  // The header gets a ground of its own once the page moves under it
+  const header = document.querySelector('.site-header');
+  if (header) {
+    const stick = () => header.classList.toggle('is-stuck', window.scrollY > 8);
+    addEventListener('scroll', stick, { passive: true });
+    stick();
+  }
+
   // Scroll reveal (immediately reveal elements already in or near viewport)
   const revealEls = document.querySelectorAll('[data-animate]');
   if ('IntersectionObserver' in window && revealEls.length) {

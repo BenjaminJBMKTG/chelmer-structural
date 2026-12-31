@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
@@ -46,7 +45,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -81,21 +80,19 @@
 
   <main id="main-content">
 
-    <section class="contact-hero">
+    <section class="hero-page contact-hero">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Request a Survey</span>
         </nav>
-
-        <div class="contact-hero__intro">
+        <div class="contact-split">
+          <div class="contact-hero__intro">
 <h1>Request an independent Essex subsidence survey</h1>
           <p class="lead">
             Tell us your Essex postcode, property type, and the cracking you have noticed. We pass enquiries strictly to independent chartered structural engineers or building surveyors who do not sell repair works.
           </p>
         </div>
-
-        <div class="contact-split">
-          <div class="form-card">
+          <div class="form-card paper">
             <form id="survey-enquiry-form" class="form-grid" data-ab-lead data-success="Thank you. Your enquiry has been received and will be passed to an independent structural engineer covering your Essex postcode." action="https://portal.absystems.io/api/public/leads/chelmer-structural" method="POST">
               <div class="form-row-2">
                 <div class="form-field">
@@ -170,7 +167,7 @@
 
             <div class="fact-sheet">
               <div class="fact-sheet__title">What happens next</div>
-              <p style="font-size: 0.9rem; margin-bottom: var(--space-3);">
+              <p>
                 Chelmer Structural is an independent UK referral desk focused solely on Essex postcodes. Your enquiry will be passed to an independent structural engineer or building surveyor covering your area.
               </p>
               <ol class="steps-list">
@@ -243,7 +240,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

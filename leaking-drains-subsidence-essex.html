@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -118,7 +117,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -153,12 +152,12 @@
 
   <main id="main-content">
 
-    <section class="hero-brief">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Leaking Drain Subsidence in Essex</span>
         </nav>
-        <div class="hero-brief__grid">
+        <div class="split">
           <div class="prose-narrow">
             <h1>Leaking drain subsidence in Essex: causes, checks and next steps</h1>
             <p class="lead">
@@ -169,7 +168,7 @@
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request an Independent Survey</a>
-              <a class="btn btn-outline-dark" href="/crack-diagnosis-guide">Check BRE 251 Crack Widths</a>
+              <a class="btn btn-quiet" href="/crack-diagnosis-guide">Check BRE 251 Crack Widths</a>
             </div>
           </div>
 
@@ -198,19 +197,17 @@
       </div>
     </section>
 
-    <section class="section section--chalk" id="essex-soil-mechanisms">
+    <section class="section" id="essex-soil-mechanisms">
       <div class="container">
-        <div class="section-header" data-animate>
-          <div>
+        <div class="part" data-animate>
+          <div class="part__head">
             <h2>How leaking drain subsidence works on Essex soils</h2>
-          </div>
-          <p class="lead">
+            <p class="lead">
             The <a href="https://www.abi.org.uk/products-and-issues/choosing-the-right-insurance/home-insurance/subsidence/" target="_blank" rel="noopener noreferrer">Association of British Insurers (ABI)</a> lists leaking drains as a key cause of UK subsidence. In Essex, the way a broken pipe moves a wall depends on whether the house sits on gravel or heavy clay.
           </p>
-        </div>
-
-        <div class="prose-narrow">
-          <p>
+          </div>
+          <div class="part__body">
+            <p>
             A house footing spreads the weight of the wall onto firm soil. When a foul pipe, gully pot, or rainwater drain cracks next to a footing, escaping water upsets that support in three ways across Essex.
           </p>
           <p>
@@ -222,9 +219,10 @@
           <p>
             <strong>Local clay swelling (heave).</strong> Where large trees have already dried out clay beside a house, a sudden pipe leak can wet one narrow strip of dry clay while the rest stays dry. That soaked clay swells upwards and lifts one corner of the footing. On the wall, the cracks look much like subsidence until an engineer checks floor and brickwork levels.
           </p>
+          </div>
         </div>
 
-        <div class="data-table-wrap" style="margin-top: var(--space-8);" data-animate>
+        <div class="data-table-wrap" data-animate>
           <table role="table" class="data-table">
             <thead role="rowgroup">
               <tr role="row">
@@ -259,19 +257,17 @@
       </div>
     </section>
 
-    <section class="section section--flint" id="essex-pipe-eras">
+    <section class="section" id="essex-pipe-eras">
       <div class="container">
-        <div class="section-header" data-animate>
-          <div>
+        <div class="part" data-animate>
+          <div class="part__head">
             <h2>Which Essex homes face the highest drain-leak risk</h2>
-          </div>
-          <p class="lead">
+            <p class="lead">
             Modern plastic (uPVC) pipes use flexible rubber seals that bend slightly without splitting. Older Essex homes still rely on rigid clay or post-war fibre pipes that crack much more easily.
           </p>
-        </div>
-
-        <div class="prose-narrow">
-          <h3>Victorian and Edwardian salt-glazed clay drains</h3>
+          </div>
+          <div class="part__body">
+            <h3>Victorian and Edwardian salt-glazed clay drains</h3>
           <p>
             Homes built before about 1970, including Victorian terraces in Colchester New Town, Old Moulsham in Chelmsford, and Edwardian villas in Leigh-on-Sea, Westcliff, and Brentwood, mostly have salt-glazed clay pipes. Builders joined these short clay lengths with rigid sand-and-cement mortar.
           </p>
@@ -282,7 +278,7 @@
             In many older Essex terraces, rear kitchens and old outside WC blocks sit on shallow brick footings only 300 to 600 millimetres deep. Because foul gullies and rainwater pipes hug those exact back corners, one broken gully pot can soak the footing right beneath the wall.
           </p>
 
-          <h3 style="margin-top: var(--space-8);">Post-war pitch fibre drains in 1950s to 1970s estates</h3>
+          <h3>Post-war pitch fibre drains in 1950s to 1970s estates</h3>
           <p>
             During the post-war housing boom, builders across Essex laid pitch fibre pipes as a light, cheap option instead of clay. Made from wood pulp soaked in coal tar pitch, these pipes are still found on 1950s, 1960s, and 1970s estates in <a href="/subsidence-survey-basildon-billericay">Basildon and Wickford</a>, <a href="/subsidence-survey-harlow">Harlow New Town</a>, and parts of Chelmsford and Southend.
           </p>
@@ -290,27 +286,26 @@
             Pitch fibre pipes had an expected life of about 40 years. Decades of hot washing-machine water, soap, and kitchen fat soften the pipe wall. Over time, the inner lining blisters, peels in layers, and squashes into a flat oval. As joints open or walls split, foul water seeps steadily into the clay around the footings.
           </p>
 
-          <h3 style="margin-top: var(--space-8);">Shallow extensions, soakaways and rainwater gullies</h3>
+          <h3>Shallow extensions, soakaways and rainwater gullies</h3>
           <p>
             Not every damaging leak comes from a foul sewer. Rainwater soakaways dug less than five metres from a house wall, cracked gully traps, and poorly joined extension drains dump thousands of litres of roof water next to shallow footings in wet Essex winters. On sloping clay plots in Brentwood, Loughton, or Leigh-on-Sea, water trapped behind patios or garden walls can soak the downhill wall without leaving a puddle on top.
           </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk" id="warning-signs">
+    <section class="section" id="warning-signs">
       <div class="container">
-        <div class="section-header" data-animate>
-          <div>
+        <div class="part" data-animate>
+          <div class="part__head">
             <h2>Signs of leaking drain subsidence around your house</h2>
-          </div>
-          <p class="lead">
+            <p class="lead">
             Movement from a broken drain is usually local and steady through the year. Pure tree-root clay shrinkage tends to open cracks in dry late summer and close them slightly in winter.
           </p>
-        </div>
-
-        <div class="prose-narrow">
-          <p>
+          </div>
+          <div class="part__body">
+            <p>
             Before booking repair work, walk round the outside walls and take dated photos of any cracks and drains. Under the <a href="/crack-diagnosis-guide">BRE Digest 251 crack scale</a>, diagonal cracks wider than 3 millimetres that run through both outside bricks and inside plaster need an independent check, especially near a drain run.
           </p>
           <ul class="check-list">
@@ -320,9 +315,10 @@
             <li><strong>Damp low brickwork, thick moss, or drain smells:</strong> Dark wet bricks near ground level, lush weeds beside a gully, or slow-draining sinks point to water escaping underground.</li>
             <li><strong>Sticking doors or sloping floors by one corner:</strong> As a short stretch of footing drops, door frames twist out of square and floors dip towards the outer wall.</li>
           </ul>
+          </div>
         </div>
 
-        <div class="data-table-wrap" style="margin-top: var(--space-8);" data-animate>
+        <div class="data-table-wrap" data-animate>
           <table role="table" class="data-table">
             <thead role="rowgroup">
               <tr role="row">
@@ -358,9 +354,9 @@
       </div>
     </section>
 
-    <section class="section section--slate" id="cause-or-symptom">
+    <section class="section" id="cause-or-symptom">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="split" data-animate>
           <div>
             <h2>Did the drain cause the subsidence, or did the ground crack the pipe?</h2>
             <p class="lead">
@@ -394,40 +390,37 @@
       </div>
     </section>
 
-    <section class="section section--flint" id="investigation-process">
+    <section class="section" id="investigation-process">
       <div class="container">
-        <div class="section-header" data-animate>
-          <div>
+        <div class="part" data-animate>
+          <div class="part__head">
             <h2>How an independent engineer and CCTV drain survey work together</h2>
-          </div>
-          <p class="lead">
+            <p class="lead">
             A clear step-by-step check avoids unneeded digging and gives you solid written findings, whether you own the home or need a <a href="/pre-purchase-structural-survey">pre-purchase structural survey</a> in Essex.
           </p>
-        </div>
-
-        <div class="prose-narrow">
-          <ol class="check-list">
+          </div>
+          <div class="part__body">
+            <ol class="check-list">
             <li><strong>Independent structural inspection (<span class="mono">&pound;625 to &pound;1,725</span>):</strong> A chartered structural engineer (MIStructE or MICE) checks the crack layout, floor levels, wall plumb, local soil, and nearby trees, then names the exact foul and rainwater runs to test. See our <a href="/subsidence-survey-costs-essex">2026 Essex survey cost guide</a> for full price ranges.</li>
             <li><strong>Targeted CCTV drain survey (<span class="mono">&pound;150 to &pound;300</span>):</strong> A drainage firm sends a camera down the pipes, logging pipe type (clay, pitch fibre, or plastic), open joints, ring cracks, roots, and slope falls. Where a fine joint leak is likely next to a shallow wall, a water pressure or dye test confirms if water is escaping.</li>
             <li><strong>Focused drain repair:</strong> When the engineer confirms a leak is driving the drop, most local breaks in Essex clay or pitch fibre pipes can be fixed with cured-in-place pipe (CIPP) patch lining, full lining, or short open-cut replacement instead of underpinning.</li>
             <li><strong>Post-repair monitoring:</strong> Once the pipe is sealed, the engineer may advise Tell-Tale crack gauges for 6 to 12 months while wet soil drains and settles. Only after movement stops should helical bar stitching and redecorating go ahead.</li>
           </ol>
 
-          <h3 style="margin-top: var(--space-8);">How our independent referrals work</h3>
+          <h3>How our independent referrals work</h3>
           <p>
             Chelmer Structural is an independent guide and survey referral service across Essex (<a href="/areas-covered">see all Essex areas and geology</a>). We connect homeowners and buyers with independent chartered structural engineers and building surveyors who do not sell underpinning, resin injection, or drainage works. We may receive a referral fee when an independent firm accepts an introduction; you pay no extra fee to us, and your survey agreement is directly with the engineer. We do not handle, manage, or advise on insurance claims; if you plan to tell your buildings insurer, contact them directly before starting permanent repairs.
           </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk" id="faq">
+    <section class="section" id="faq">
       <div class="container">
-        <div class="section-header--stack">
+        <div class="faq">
           <h2>Frequently asked questions about leaking drain subsidence in Essex</h2>
-        </div>
-
-        <div class="faq-list">
+          <div class="faq-list">
           <details>
             <summary>How fast can a leaking drain cause subsidence in Essex?</summary>
             <p>The speed depends on the soil under the footing. On sandy gravel in Colchester or the Chelmer valley, a steady leak can wash out fine sand over a few months. On stiff London Clay in Brentwood, Basildon, or Southend, soil softening tends to build more slowly over one or more years, though a cracked gully right next to a shallow rear wall can cause cracks much sooner.</p>
@@ -449,15 +442,18 @@
             <p>No. Chelmer Structural is an independent guide and survey referral service. We pass enquiries to independent chartered structural engineers and building surveyors, and we may receive a referral fee when a firm accepts an introduction. We do not handle, manage, or advise on insurance claims; speak to your buildings insurer directly about your policy.</p>
           </details>
         </div>
-
-        <div class="prose-narrow" style="margin-top: var(--space-10);">
-          <h2>Request an independent structural survey in Essex</h2>
-          <p>Send us your Essex postcode, the rough age of the house, and where the cracks sit near your drains or gullies. We will pass your enquiry to an independent chartered structural engineer or building surveyor covering your town.</p>
         </div>
-        <div class="cta-row" style="margin-top: var(--space-6);">
+      </div>
+    </section>
+
+    <section class="section closing">
+      <div class="container closing-text">
+        <h2>Request an independent structural survey in Essex</h2>
+          <p>Send us your Essex postcode, the rough age of the house, and where the cracks sit near your drains or gullies. We will pass your enquiry to an independent chartered structural engineer or building surveyor covering your town.</p>
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">See 2026 Survey Costs</a>
-          <a class="btn btn-outline-dark" href="/areas-covered">Explore Essex Town Guides</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">See 2026 Survey Costs</a>
+          <a class="btn btn-quiet" href="/areas-covered">Explore Essex Town Guides</a>
         </div>
       </div>
     </section>
@@ -521,7 +517,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -59,7 +58,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -94,12 +93,12 @@
 
   <main id="main-content">
 
-    <section class="hero-brief">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Tree Roots &amp; London Clay</span>
         </nav>
-        <div class="hero-brief__grid">
+        <div class="split">
           <div>
 <h1>Tree roots and London Clay subsidence in Essex</h1>
             <p class="lead">
@@ -109,11 +108,27 @@
               <a class="btn btn-primary" href="/contact">Speak With an Independent Engineer</a>
             </div>
           </div>
+
+          <div class="tree-heights" aria-hidden="true">
+            <div class="staff">
+              <b style="--h:30">30 m</b><b style="--h:20">20 m</b><b style="--h:10">10 m</b>
+              <span class="tree tree--open" style="--from:0;--to:22"></span>
+              <span class="tree" style="--from:15;--to:28"></span>
+              <span class="tree" style="--from:18;--to:20"></span>
+              <span class="tree" style="--from:10;--to:25"></span>
+            </div>
+            <div class="staff-names">
+              <div>English Oak<span>Up to 20 m+</span></div>
+              <div>Willow &amp; Poplar<span>15 to 28 m</span></div>
+              <div>Eucalyptus &amp; Leyland Cypress<span>18 to 20 m</span></div>
+              <div>Hawthorn, Plane &amp; Ash<span>10 to 25 m</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -165,11 +180,13 @@
       </div>
     </section>
 
-    <section class="section section--slate">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
-          <div>
-<h2>Why felling a large tree suddenly can make cracks worse</h2>
+        <div class="part" data-animate>
+          <div class="part__head">
+            <h2>Why felling a large tree suddenly can make cracks worse</h2>
+          </div>
+          <div class="part__body">
             <p class="lead">
               Homeowners sometimes cut down a mature oak or willow straight after spotting a crack. On heavy Essex London Clay, removing a tree that predates the house can allow desiccated clay to rehydrate and swell upwards, causing clay heave.
             </p>
@@ -183,9 +200,9 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section closing">
       <div class="container">
-        <div class="section-header" style="margin-bottom: 0;" data-animate>
+        <div class="section-header" data-animate>
           <div>
 <h2>See how clay and trees interact in your part of Essex</h2>
           </div>
@@ -258,7 +275,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

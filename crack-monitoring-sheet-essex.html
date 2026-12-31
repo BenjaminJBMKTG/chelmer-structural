@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
       <script type="application/ld+json">
 {
@@ -90,7 +89,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -124,32 +123,19 @@
   </div>
 <main id="main-content">
 
-    <section class="hero-brief monitor-hero">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Crack monitoring sheet</span>
         </nav>
-        <div class="prose-narrow">
+        <div class="sheet-desk sheet-desk--lead">
           <h1>Crack monitoring sheet for Essex homes: record, chart and check crack widths</h1>
-          <p class="lead">A crack monitoring sheet is a dated record of how wide a crack is, measured at the same points over weeks or months. This page gives you a blank A4 sheet to print or download, a spreadsheet that charts each crack, and a checker that matches a width to its BRE Digest 251 category.</p>
-          <p>A single measurement tells you how wide a crack is today. Repeated measurements show whether it is opening, closing or staying still, which is the question that matters on Essex clay.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#monitoring-sheet">Get the monitoring sheet</a>
-            <a class="btn btn-outline-dark" href="#width-checker">Check a crack width</a>
-          </div>
-          <p class="monitor-date">Published by Chelmer Structural on <time datetime="2026-12-30">30 December 2026</time></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--flint section--compact" id="monitoring-sheet">
-      <div class="container">
-        <div class="monitor-sheet monitor-sheet--download">
+        <div class="monitor-sheet" id="monitoring-sheet">
           <div class="monitor-sheet__head">
             <h2 class="monitor-sheet__title">Crack-monitoring sheet</h2>
             <div class="monitor-actions">
               <a class="btn btn-primary" href="/assets/crack-monitoring-sheet-essex.pdf" download>Download the A4 PDF</a>
-              <button type="button" class="btn btn-outline-dark monitor-sheet__print" onclick="window.print()">Print this sheet</button>
+              <button type="button" class="btn monitor-sheet__print" onclick="window.print()">Print this sheet</button>
             </div>
           </div>
           <p class="monitor-sheet__intro">A blank sheet for your own dated record. Give each crack a short reference, measure it at the same point each time and note the width in millimetres.</p>
@@ -185,20 +171,31 @@
           <p class="monitor-sheet__note">Your own notes are not a structural assessment. If a crack is widening, diagonal, or wider than 5 mm, ask an independent structural engineer to inspect it.</p>
           <p class="monitor-sheet__licence">Sheet by Chelmer Structural, www.chelmerstructural.co.uk/crack-monitoring-sheet-essex. Reuse it under CC BY 4.0 with credit to Chelmer Structural.</p>
         </div>
-
+        <div class="desk-side">
+          <div class="desk-side__intro">
+          <p class="lead">A crack monitoring sheet is a dated record of how wide a crack is, measured at the same points over weeks or months. This page gives you a blank A4 sheet to print or download, a spreadsheet that charts each crack, and a checker that matches a width to its BRE Digest 251 category.</p>
+          <p>A single measurement tells you how wide a crack is today. Repeated measurements show whether it is opening, closing or staying still, which is the question that matters on Essex clay.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#monitoring-sheet">Get the monitoring sheet</a>
+            <a class="btn btn-quiet" href="#width-checker">Check a crack width</a>
+          </div>
+          <p class="published">Published by Chelmer Structural on <time datetime="2026-12-30">30 December 2026</time></p>
+          </div>
         <div class="download-panel" id="spreadsheet">
           <h2>Spreadsheet that charts each crack</h2>
           <p>The Excel workbook has the same columns as the sheet: date, crack reference, location, width in mm and notes. Type your readings on the Readings tab. The Chart tab draws a line of width over time for each crack reference, up to six cracks. It uses ordinary formulas, with no macros.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="/assets/crack-monitoring-log-essex.xlsx" download>Download the Excel workbook</a>
-            <a class="btn btn-outline-dark" href="/assets/crack-monitoring-log-essex.csv" download>Download the CSV</a>
+            <a class="btn btn-quiet" href="/assets/crack-monitoring-log-essex.csv" download>Download the CSV</a>
           </div>
           <p class="download-panel__licence">The sheet, PDF, workbook and CSV are by Chelmer Structural and may be reused under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">Creative Commons Attribution 4.0 licence</a>, with credit to Chelmer Structural and a link to this page. The photograph further down this page has its own licence, shown in its caption.</p>
+        </div>
+        </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk section--compact" id="width-checker">
+    <section class="section" id="width-checker">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -207,7 +204,14 @@
           <p class="lead">Enter the width of a crack in millimetres to see which BRE Digest 251 category it falls into. The checker runs in your browser. It does not store what you type or send it anywhere.</p>
         </div>
 
-        <div class="checker">
+        <div class="checker rule">
+          <div class="scale">
+              <div class="bands" aria-hidden="true"><i></i><i><em>Cat 1</em></i><i><em>Cat 2</em></i><i><em>Cat 3</em></i><i><em>Cat 4</em></i><i><em>Cat 5</em></i></div>
+              <input aria-label="Move the marker to your crack width in millimetres" type="range" min="0" max="30" step="0.1" value="0">
+              <div class="ticks" aria-hidden="true"><span>0</span><span>1</span><span>5</span><span>15</span><span>25</span></div>
+            </div>
+          <p class="rule-note"><span>Drag to your crack width</span></p>
+          <div class="checker-read">
           <form class="checker__form" id="crack-width-form" novalidate>
             <label for="crack-width">Crack width in mm</label>
             <div class="checker__row">
@@ -218,6 +222,7 @@
           </form>
           <div class="checker__result" id="crack-width-result" aria-live="polite" aria-atomic="true"></div>
           <noscript><p class="checker__hint">The checker needs JavaScript. The table below gives the same categories.</p></noscript>
+          </div>
         </div>
 
         <div class="data-table-wrap checker-table" id="category-table">
@@ -271,18 +276,18 @@
             </tbody>
           </table>
         </div>
-        <div class="checker-notes prose-narrow">
+        <div class="checker-notes">
           <p>Categories and width bands: BRE Digest 251, <cite>Assessment of damage in low-rise buildings</cite>, Building Research Establishment. The descriptions and next steps are Chelmer Structural's own summary. At a boundary, the lower category applies: exactly 1 mm is category 1, exactly 5 mm is category 2, and exactly 25 mm is category 4.</p>
           <p><strong>Width alone is not a diagnosis.</strong> The direction of a crack, whether it tapers, the pattern it forms with other cracks, and whether it is changing over time all matter. Only an engineer's inspection can confirm the cause. See the <a href="/crack-diagnosis-guide">crack diagnosis guide</a> for how these patterns differ.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section--flint monitor-guide-section">
+    <section class="section">
       <div class="container">
-        <div class="monitor-guide">
-
-          <h2 id="how-to-measure">How to measure a crack</h2>
+        <div class="part">
+          <div class="part__head"><h2 id="how-to-measure">How to measure a crack</h2></div>
+          <div class="part__body">
           <p>You can keep a useful record with simple tools. Whichever method you use, write down the date, the crack reference, where on the crack you measured and the width in millimetres.</p>
 
           <h3>Crack-width gauge</h3>
@@ -296,24 +301,33 @@
               <source srcset="/assets/avongard-tell-tale-crack-monitor.webp" type="image/webp">
               <img src="/assets/avongard-tell-tale-crack-monitor.jpg" alt="Clear Avongard tell-tale gauge fixed across a gap in a stone wall." width="1200" height="900" loading="lazy" decoding="async">
             </picture>
-            <figcaption>Tell-tale crack monitor fixed across a gap in the stonework of Penrhyn Bridge, Bangor. <span class="content-photo__credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:An_Avongard_Tell-Tale_gauge_on_Penrhyn_Bridge_at_Porth_Penrhyn,_Bangor_-_geograph.org.uk_-_7756137.jpg">Meirion</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized.</span></figcaption>
+            <figcaption>Tell-tale crack monitor fixed across a gap in the stonework of Penrhyn Bridge, Bangor. <span>Photo: <a href="https://commons.wikimedia.org/wiki/File:An_Avongard_Tell-Tale_gauge_on_Penrhyn_Bridge_at_Porth_Penrhyn,_Bangor_-_geograph.org.uk_-_7756137.jpg">Meirion</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized.</span></figcaption>
           </figure>
 
           <h3>Pencil marks</h3>
           <p>If you have no gauge, draw a short pencil line across each end of the crack and write the date beside it. At the next visit, check whether the crack has grown past either mark. You can also measure between two small marks made on either side of the crack with a steel rule or callipers. Pencil marks are less precise than a gauge, so use them to spot change rather than to classify the crack.</p>
-
-          <h2 id="same-points">Measure at the same points and the same time of day</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="same-points">Measure at the same points and the same time of day</h2></div>
+          <div class="part__body">
           <p>A crack is rarely the same width along its whole length. If you measure near the top one month and near the middle the next, the difference may come from where you measured. Give each crack a reference, such as C1, and mark the measuring point with a small pencil tick or on a sketch. Measure there every time.</p>
           <p>Buildings expand and contract slightly as they warm up and cool down, so readings taken in the morning and the afternoon can differ a little. Aim for the same time of day, and note the weather if a reading looks unusual. Monthly readings are a practical interval for most homes, with extra readings after a long dry spell or heavy rain.</p>
-
-          <h2 id="seasonal">Why London Clay makes the season matter</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="seasonal">Why London Clay makes the season matter</h2></div>
+          <div class="part__body">
           <p>Much of Essex sits on London Clay, which shrinks as it dries and swells as it takes up water again. Cracks linked to this cycle often open towards the end of summer and close partly over a wet winter. A record that covers only a few weeks can miss that pattern, or mistake a seasonal change for ongoing movement.</p>
           <p><a href="https://www.rics.org/consumer-guides/subsidence">RICS</a> says cracks may need to be measured and monitored for as long as 12 months, or longer in extreme cases. A year of readings covers both the dry and the wet part of the cycle. Trees can add to the drying in summer, and removing a large tree can lead to the clay swelling later. The <a href="/tree-roots-london-clay">tree roots and London Clay guide</a> explains both effects.</p>
           <p>Leaking drains can also soften or wash out the ground, as the <a href="/leaking-drains-subsidence-essex">leaking drains guide</a> describes.</p>
-
-          <h2 id="when-to-stop">When to stop monitoring and get an inspection</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="when-to-stop">When to stop monitoring and get an inspection</h2></div>
+          <div class="part__body">
           <p>Stop waiting and arrange an inspection if any of these apply:</p>
-          <ul class="monitor-list">
+          <ul class="check-list">
             <li>The crack is wider than 5 mm, which is category 3 or above.</li>
             <li>Readings show the crack getting wider over several visits, rather than opening and closing with the seasons.</li>
             <li>The crack runs diagonally, steps along mortar joints, or is wider at the top than at the bottom.</li>
@@ -322,6 +336,7 @@
           </ul>
           <p>If the readings stay steady across the seasons, show them to an engineer or surveyor and ask whether monitoring can end. Keep the sheet or spreadsheet, because a buyer, lender or future owner may ask for it. If you need an independent opinion, you can <a href="/contact">request an independent structural survey</a>.</p>
           <p>Chelmer Structural may receive a referral fee when an independent engineer or surveyor accepts an introduction. You pay no extra fee to us, and your agreement is directly with the engineer. We do not handle, manage or advise on insurance claims.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -384,7 +399,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>
@@ -393,6 +408,7 @@
 
   <script src="script.js" defer></script>
   <script src="/crack-width-checker.js" defer></script>
+  <script src="/crack-rule.js" defer></script>
   <script src="/ab-leads.js" data-site="chelmer-structural" defer></script>
 </body>
 </html>

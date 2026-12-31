@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -45,7 +44,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -80,45 +79,26 @@
 
   <main id="main-content">
 
-    <section class="hero-brief">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Essex Areas &amp; Geology</span>
         </nav>
-        <div class="hero-brief__grid">
-          <div class="prose-narrow">
-<h1>Essex geology and local subsidence survey guides</h1>
+        <div class="hero-tool">
+          <h1>Essex geology and local subsidence survey guides</h1>
+          <div>
             <p class="lead">
               Essex is not one uniform slab of soil. From deep London Clay in Basildon and Brentwood to glacial gravel terraces around Colchester and boulder clay in Harlow, local ground conditions shape why houses move.
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Check Engineer Availability</a>
-              <a class="btn btn-outline-dark" href="#geology">Jump to Town Index</a>
-            </div>
-          </div>
-
-          <aside class="fact-sheet" aria-label="Essex soil zones overview">
-            <div class="fact-sheet__title">Essex ground conditions summary</div>
-            <dl class="fact-sheet__list">
-              <div class="fact-sheet__row">
-                <dt>Central &amp; south Essex</dt>
-                <dd>Deep high-plasticity London Clay and Claygate Beds (Chelmsford, Brentwood, Basildon, Billericay, Southend).</dd>
-              </div>
-              <div class="fact-sheet__row">
-                <dt>West Essex</dt>
-                <dd>London Clay slopes around Epping Forest (<span class="mono">IG10, CM16</span>) and Lowestoft boulder clay in Harlow (<span class="mono">CM17 to CM20</span>).</dd>
-              </div>
-              <div class="fact-sheet__row">
-                <dt>North-east Essex</dt>
-                <dd>Mixed London Clay and glacial sand-and-gravel terraces around Colchester (<span class="mono">CO1 to CO4</span>), where drain washout is common.</dd>
-              </div>
-            </dl>
-          </aside>
+              <a class="btn btn-quiet" href="#geology">Jump to Town Index</a>
+            </div></div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk" id="geology">
+    <section class="section" id="geology">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -173,12 +153,29 @@
             <span class="county-index__cta">Read the town guide</span>
           </a>
         </div>
+        <aside class="fact-sheet fact-sheet--wide" aria-label="Essex soil zones overview">
+            <div class="fact-sheet__title">Essex ground conditions summary</div>
+            <dl class="fact-sheet__list">
+              <div class="fact-sheet__row">
+                <dt>Central &amp; south Essex</dt>
+                <dd>Deep high-plasticity London Clay and Claygate Beds (Chelmsford, Brentwood, Basildon, Billericay, Southend).</dd>
+              </div>
+              <div class="fact-sheet__row">
+                <dt>West Essex</dt>
+                <dd>London Clay slopes around Epping Forest (<span class="mono">IG10, CM16</span>) and Lowestoft boulder clay in Harlow (<span class="mono">CM17 to CM20</span>).</dd>
+              </div>
+              <div class="fact-sheet__row">
+                <dt>North-east Essex</dt>
+                <dd>Mixed London Clay and glacial sand-and-gravel terraces around Colchester (<span class="mono">CO1 to CO4</span>), where drain washout is common.</dd>
+              </div>
+            </dl>
+          </aside>
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section closing">
       <div class="container">
-        <div class="section-header--stack" data-animate>
+        <div class="closing-text" data-animate>
 <h2>Also covering Maldon, Braintree, Witham, and Saffron Walden</h2>
           <p class="lead">
             Enquiries from wider Essex towns including Maldon, Burnham-on-Crouch, Witham, Braintree, Rayleigh, Benfleet, Ongar, Dunmow, and Saffron Walden are also accepted through our enquiry form.
@@ -249,7 +246,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

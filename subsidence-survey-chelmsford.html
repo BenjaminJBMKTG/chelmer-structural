@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -88,7 +87,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -123,19 +122,18 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <a href="/areas-covered">Essex Areas</a> <span>/</span> <span>Chelmsford</span>
         </nav>
-        <div class="hero-split__grid">
+        <div class="split">
           <div>
-            <div class="eyebrow-postcodes"><span class="postcode-pill">CM1, CM2, CM3</span></div>
             <h1>Independent subsidence surveys in Chelmsford</h1>
             <p class="lead">Chelmsford homes straddle two very different ground conditions: River Chelmer alluvial gravels in the valley floor and high-shrinkage London Clay across Springfield, Galleywood, Great Baddow, and Writtle. An independent structural engineer distinguishes clay desiccation from drain washout before you commit to costly works.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Chelmsford Survey</a>
-              <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
+              <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
             </div>
           </div>
           <aside class="fact-sheet" aria-label="Chelmsford geology and housing reference">
@@ -143,7 +141,7 @@
             <dl class="fact-sheet__list">
               <div class="fact-sheet__row">
                 <dt>Postcodes covered</dt>
-                <dd class="mono">CM1, CM2, CM3</dd>
+                <dd class="mono reading">CM1, CM2, CM3</dd>
               </div>
               <div class="fact-sheet__row">
                 <dt>Primary subsoil</dt>
@@ -155,7 +153,7 @@
               </div>
               <div class="fact-sheet__row">
                 <dt>Typical survey fee</dt>
-                <dd><span class="mono">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
+                <dd><span class="mono reading">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
               </div>
             </dl>
           </aside>
@@ -163,28 +161,22 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="split" data-animate>
           <div class="prose-narrow">
 <h2>Chelmer valley gravels vs surrounding London Clay</h2>
             <p>Properties along Old Moulsham and the central Chelmer valley often sit on river terrace sands and gravels, where broken Victorian clay drains can wash fine soil away beneath shallow brick footings. Step slightly uphill into Springfield, Great Baddow, Galleywood, or Danbury, and you move onto deep London Clay and Claygate Beds that shrink sharply during dry Essex summers.</p>
-            <h3 style="margin-top: var(--space-8);">Common Chelmsford housing patterns engineers inspect</h3>
+            <h3>Common Chelmsford housing patterns engineers inspect</h3>
             <ul class="check-list">
               <li>Old Moulsham and New Street Victorian terraces: shallow brick strip footings and 1970s rear kitchen additions.</li>
               <li>1930s to 1960s semis in Great Baddow and Widford: bay-window movement and differential cracking at single-storey side extensions.</li>
               <li>Wooded plots in Galleywood, Danbury, and Writtle: mature oak and willow water extraction in dry late summers.</li>
             </ul>
-            <figure class="content-photo">
-              <picture>
-                <source srcset="/assets/marked-vertical-crack-brick-swindon.webp" type="image/webp">
-                <img src="/assets/marked-vertical-crack-brick-swindon.jpg" alt="Vertical crack running through a red brick wall, with a handwritten dated label attached beside it." width="1200" height="900" loading="lazy" decoding="async">
-              </picture>
-              <figcaption>Vertical crack in a brick railway bridge near Swindon, being monitored with a dated marker. <span class="content-photo__credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tell-tale,_railway_bridge,_near_Haydon_Wick,_Swindon_-_geograph.org.uk_-_1705305.jpg">Brian Robert Marshall</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized.</span></figcaption>
-            </figure>
           </div>
 
-          <aside class="card">
+          <div class="side">
+          <aside class="card card--places">
             <div class="card__tag">Localities covered (CM1, CM2, CM3)</div>
             <h3>Neighbourhoods across Chelmsford</h3>
             <p>Independent structural engineer referrals cover Chelmsford and surrounding villages, including:</p>
@@ -199,44 +191,54 @@
               <li>Widford</li>
             </ul>
           </aside>
+          <figure class="content-photo">
+              <picture>
+                <source srcset="/assets/marked-vertical-crack-brick-swindon.webp" type="image/webp">
+                <img src="/assets/marked-vertical-crack-brick-swindon.jpg" alt="Vertical crack running through a red brick wall, with a handwritten dated label attached beside it." width="1200" height="900" loading="lazy" decoding="async">
+              </picture>
+              <figcaption>Vertical crack in a brick railway bridge near Swindon, being monitored with a dated marker. <span>Photo: <a href="https://commons.wikimedia.org/wiki/File:Tell-tale,_railway_bridge,_near_Haydon_Wick,_Swindon_-_geograph.org.uk_-_1705305.jpg">Brian Robert Marshall</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized.</span></figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="grid-2" data-animate>
-          <div class="card">
-            <div class="card__tag">Common false alarms in Chelmsford</div>
+        <div class="rows" data-animate>
+          <div class="row">
+            <div>Common false alarms in Chelmsford</div>
             <h3>Cracks that look like subsidence but usually are not</h3>
+            <div>
             <ul class="check-list">
               <li>Horizontal cracking above 1980s uPVC replacement windows in Old Moulsham caused by missing steel lintels, not foundation drop.</li>
               <li>Historic diagonal plaster cracks in pre-1900 terraces that have been stable for decades.</li>
               <li>Shrinkage gaps along newly fitted loft-conversion stud partitions.</li>
             </ul>
+            </div>
           </div>
 
-          <div class="card">
-            <div class="card__tag">2026 cost &amp; independence reminder</div>
+          <div class="row">
+            <div>2026 cost &amp; independence reminder</div>
             <h3>What an independent Chelmsford survey costs</h3>
+            <div>
             <p>
               Specific chartered structural engineer inspections typically cost &pound;625 to &pound;1,725 (average &pound;1,175, Checkatrade). By contrast, ABI reported that the average UK domestic subsidence claim reached &pound;20,000 in Q2 2026.
             </p>
             <p>
               An impartial engineer gives you a BRE Digest 251 classification, likely cause, and practical next steps without trying to sell underpinning. We do not handle insurance claims.
             </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack" data-animate>
-<h2>Frequently asked questions</h2>
-        </div>
-
-        <div class="faq-list" data-animate>
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <div class="faq-list" data-animate>
           <details>
             <summary>How much is a subsidence survey in Chelmsford?</summary>
             <p>Independent chartered structural engineer inspections in Chelmsford typically sit within the £625 to £1,725 UK benchmark (average £1,175), depending on whether you need a single-defect visit or a whole-house pre-purchase report.</p>
@@ -246,12 +248,17 @@
             <p>Yes, particularly in Old Moulsham and older parts of Great Baddow where original salt-glazed clay pipes are common. A £150 to £350 CCTV drain check frequently rules in or out a leaking gully quickly.</p>
           </details>
         </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="cta-row" style="margin-top: var(--space-10);">
+    <section class="section closing closing--links">
+      <div class="container closing-text">
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Chelmsford Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-brentwood">Brentwood</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-basildon-billericay">Basildon & Billericay</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-colchester">Colchester</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-brentwood">Brentwood</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-basildon-billericay">Basildon & Billericay</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-colchester">Colchester</a>
         </div>
       </div>
     </section>
@@ -315,7 +322,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

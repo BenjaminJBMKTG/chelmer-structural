@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -88,7 +87,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -123,40 +122,23 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <a href="/areas-covered">Essex Areas</a> <span>/</span> <span>Loughton & Epping</span>
         </nav>
-        <div class="hero-split__grid">
+        <div class="split">
           <div>
-            <div class="eyebrow-postcodes"><span class="postcode-pill">IG10, CM16</span></div>
             <h1>Independent subsidence surveys in Loughton & Epping</h1>
             <p class="lead">Loughton, Epping, Buckhurst Hill, and Theydon Bois sit directly on shrinkable London Clay bordering Epping Forest. With protected woodland trees, sloping clay streets, and high property values, getting an impartial chartered structural engineer report early prevents misdiagnosis and unnecessary underpinning.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Loughton & Epping Survey</a>
-              <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
+              <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section--chalk">
-      <div class="container">
-        <div class="grid-asym" data-animate>
-          <div class="prose-narrow">
-<h2>London Clay slopes bordering Epping Forest</h2>
-            <p>The Epping Forest ridge is classic high-plasticity London Clay with dense populations of mature English oak, beech, and hornbeam. Because many nearby trees are protected by Epping Forest conservators or local Tree Preservation Orders, structural engineers here focus heavily on confirming whether cracking is genuinely tree-driven clay desiccation, seasonal flexing, or an unrelated drainage fault.</p>
-            <h3 style="margin-top: var(--space-8);">Common Loughton & Epping housing patterns engineers inspect</h3>
-            <ul class="check-list">
-              <li>Loughton and Buckhurst Hill Edwardian and 1930s homes: steep residential streets with shallow original footings and rear extensions.</li>
-              <li>Epping and Theydon Bois period cottages and semis: mature boundary oaks and hedgerows within root-influencing distance.</li>
-              <li>Chigwell and Debden estates: post-war housing with altered rear layouts and garage conversions.</li>
-            </ul>
-          </div>
-
-          <aside class="card">
+          <aside class="card card--places">
+            <p class="town-codes">IG10, CM16</p>
             <div class="card__tag">Localities covered (IG10, CM16)</div>
             <h3>Neighbourhoods across Loughton & Epping</h3>
             <p>Independent structural engineer referrals cover Loughton & Epping and surrounding villages, including:</p>
@@ -176,40 +158,59 @@
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="grid-2" data-animate>
-          <div class="card">
-            <div class="card__tag">Common false alarms in Loughton & Epping</div>
+        <div class="part">
+          <div class="part__head"><h2>London Clay slopes bordering Epping Forest</h2></div>
+          <div class="part__body">
+            <p>The Epping Forest ridge is classic high-plasticity London Clay with dense populations of mature English oak, beech, and hornbeam. Because many nearby trees are protected by Epping Forest conservators or local Tree Preservation Orders, structural engineers here focus heavily on confirming whether cracking is genuinely tree-driven clay desiccation, seasonal flexing, or an unrelated drainage fault.</p>
+            <h3>Common Loughton & Epping housing patterns engineers inspect</h3>
+            <ul class="check-list">
+              <li>Loughton and Buckhurst Hill Edwardian and 1930s homes: steep residential streets with shallow original footings and rear extensions.</li>
+              <li>Epping and Theydon Bois period cottages and semis: mature boundary oaks and hedgerows within root-influencing distance.</li>
+              <li>Chigwell and Debden estates: post-war housing with altered rear layouts and garage conversions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="rows" data-animate>
+          <div class="row">
+            <div>Common false alarms in Loughton & Epping</div>
             <h3>Cracks that look like subsidence but usually are not</h3>
+            <div>
             <ul class="check-list">
               <li>Minor seasonal hairline reopening (< 1 mm) each September that closes fully by February without structural distress.</li>
               <li>Cracking around steel RSJ bearings following open-plan kitchen knock-throughs.</li>
               <li>Boundary retaining-wall lean in steep Buckhurst Hill gardens that does not affect the main house footings.</li>
             </ul>
+            </div>
           </div>
 
-          <div class="card">
-            <div class="card__tag">2026 cost &amp; independence reminder</div>
+          <div class="row">
+            <div>2026 cost &amp; independence reminder</div>
             <h3>What an independent Loughton & Epping survey costs</h3>
+            <div>
             <p>
               Specific chartered structural engineer inspections typically cost &pound;625 to &pound;1,725 (average &pound;1,175, Checkatrade). By contrast, ABI reported that the average UK domestic subsidence claim reached &pound;20,000 in Q2 2026.
             </p>
             <p>
               An impartial engineer gives you a BRE Digest 251 classification, likely cause, and practical next steps without trying to sell underpinning. We do not handle insurance claims.
             </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack" data-animate>
-<h2>Frequently asked questions</h2>
-        </div>
-
-        <div class="faq-list" data-animate>
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <div class="faq-list" data-animate>
           <details>
             <summary>Can protected Epping Forest or TPO trees be pruned if they cause subsidence?</summary>
             <p>Pruning or removal of protected trees requires formal application backed by clear engineering, root, and soil evidence. An independent structural engineer report is the standard first step before commissioning arboricultural or soil tests.</p>
@@ -219,13 +220,18 @@
             <p>Most independent engineers covering west Essex book site visits within 5 to 10 working days and deliver the written report within a week of inspection.</p>
           </details>
         </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="cta-row" style="margin-top: var(--space-10);">
+    <section class="section closing closing--links">
+      <div class="container closing-text">
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Loughton & Epping Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-harlow">Harlow</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-brentwood">Brentwood</a>
-          <a class="btn btn-outline-dark" href="/tree-roots-london-clay">Tree Roots & London Clay</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Essex Survey Costs</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-harlow">Harlow</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-brentwood">Brentwood</a>
+          <a class="btn btn-quiet" href="/tree-roots-london-clay">Tree Roots & London Clay</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Essex Survey Costs</a>
         </div>
       </div>
     </section>
@@ -289,7 +295,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

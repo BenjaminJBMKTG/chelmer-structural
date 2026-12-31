@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -59,7 +58,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -94,12 +93,12 @@
 
   <main id="main-content">
 
-    <section class="hero-brief">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Pre-Purchase Structural Survey</span>
         </nav>
-        <div class="hero-brief__grid">
+        <div class="split">
           <div class="prose-narrow">
 <h1>When a Level 3 home survey is not enough</h1>
             <p class="lead">
@@ -107,10 +106,10 @@
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Book a Pre-Purchase Inspection</a>
-              <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Check Survey Costs</a>
+              <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Check Survey Costs</a>
             </div>
-            <div class="hero-brief__index" aria-label="Related guides">
-              <span class="hero-brief__index-label">Related</span>
+            <div class="hero-links" aria-label="Related guides">
+              <span>Related</span>
               <a href="/crack-diagnosis-guide">BRE 251 Crack Guide</a>
               <a href="/areas-covered">Essex Postcode Geology</a>
             </div>
@@ -129,7 +128,7 @@
               </div>
               <div class="fact-sheet__row">
                 <dt>Typical fee range</dt>
-                <dd><span class="mono">&pound;625 to &pound;1,725</span> depending on property size and defect scope.</dd>
+                <dd><span class="mono reading">&pound;625 to &pound;1,725</span> depending on property size and defect scope.</dd>
               </div>
             </dl>
           </aside>
@@ -137,7 +136,7 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -184,9 +183,9 @@
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="split" data-animate>
           <div class="prose-narrow">
 <h2>When to instruct a structural engineer before exchange</h2>
             <ul class="check-list">
@@ -276,7 +275,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

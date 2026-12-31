@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -59,7 +58,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide" aria-current="page">Crack Guide</a>
@@ -94,51 +93,42 @@
 
   <main id="main-content">
 
-    <section class="hero-brief">
+    <section class="hero-page hero-page--photo">
+      <figure class="hero-photo"><picture>
+              <source srcset="/assets/stepped-diagonal-crack-brick-wall.webp" type="image/webp">
+              <img src="/assets/stepped-diagonal-crack-brick-wall.jpg" alt="Stepped diagonal crack running through brickwork from below a window down to a brick arch." width="1200" height="1202" fetchpriority="high">
+            </picture></figure>
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Crack Diagnosis Guide</span>
         </nav>
-        <div class="hero-brief__grid">
-          <div class="prose-narrow">
+        <div>
 <h1>How to tell if a wall crack in Essex is subsidence</h1>
             <p class="lead">
               A crack in brickwork or plaster is a symptom, not a diagnosis. Subsidence cracks follow distinct geometry: they are typically wider than <span class="mono">3 mm</span>, run diagonally through mortar joints, taper wider at the top, and show on both sides of the wall.
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Survey</a>
-              <a class="btn btn-outline-dark" href="#bre-251">Jump to BRE 251 Table</a>
+              <a class="btn btn-quiet" href="#bre-251">Jump to BRE 251 Table</a>
             </div>
-            <div class="hero-brief__index" aria-label="On this page">
-              <span class="hero-brief__index-label">In this brief</span>
+            <div class="hero-links" aria-label="On this page">
+              <span>In this brief</span>
               <a href="#bre-251">BRE 251 Scale (Cat 0 to 5)</a>
               <a href="/subsidence-survey-costs-essex">Essex Survey Costs</a>
               <a href="/tree-roots-london-clay">Trees &amp; London Clay</a>
             </div>
           </div>
-
-          </div>
+        <p class="photo-credit">Historic photograph of a stepped diagonal crack in a brick facade in Oudshoorn, Netherlands. <span>Photo: <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Gerard Dukker (Rijksdienst voor het Cultureel Erfgoed)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Wikimedia Commons</a>. Resized, cropped and darkened.</span></p>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="content-photo-pair" data-animate>
-          <div>
-          <div>
-<h2>Subsidence vs settlement vs thermal shrinkage vs lintel failure</h2>
-          </div>
+        <div class="section-header">
+          <div><h2>Subsidence vs settlement vs thermal shrinkage vs lintel failure</h2></div>
           <p class="lead">
             Homeowners frequently mistake corroded lintels or old historic settlement for active clay subsidence. Comparing crack direction, location, and timing rules out most false alarms quickly.
           </p>
-          </div>
-          <figure class="content-photo">
-            <picture>
-              <source srcset="/assets/stepped-diagonal-crack-brick-wall.webp" type="image/webp">
-              <img src="/assets/stepped-diagonal-crack-brick-wall.jpg" alt="Stepped diagonal crack running through brickwork from below a window down to a brick arch." width="1200" height="1202" loading="lazy" decoding="async">
-            </picture>
-            <figcaption>Historic photograph of a stepped diagonal crack in a brick facade in Oudshoorn, Netherlands. <span class="content-photo__credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg"><a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Gerard Dukker (Rijksdienst voor het Cultureel Erfgoed)</a></a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Wikimedia Commons</a>. Resized.</span></figcaption>
-          </figure>
         </div>
 
         <div class="data-table-wrap" data-animate>
@@ -182,9 +172,9 @@
       </div>
     </section>
 
-    <section class="section section--flint" id="bre-251">
+    <section class="section" id="bre-251">
       <div class="container">
-        <div class="section-header--stack" data-animate>
+        <div class="section-header" data-animate>
 <h2>The official UK crack-width categories (0 to 5)</h2>
           <p class="lead">
             Published by the Building Research Establishment, BRE Digest 251 gives engineers and surveyors a standard yardstick for classifying visible damage to masonry walls. The category numbers and width bands come from BRE Digest 251. The practical meanings below are Chelmer Structural's own summary.
@@ -206,44 +196,44 @@
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 0</td>
                 <td role="cell" data-label="Damage class">Negligible</td>
-                <td class="mono" role="cell" data-label="Typical width">&lt; 0.1 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">&lt; 0.1 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--0"></span></td>
-                <td role="cell" data-label="Practical meaning">Marks this fine are barely visible and usually sit in the surface finish.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Marks this fine are barely visible and usually sit in the surface finish.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 1</td>
                 <td role="cell" data-label="Damage class">Very Slight</td>
-                <td class="mono" role="cell" data-label="Typical width">0.1 to 1 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">0.1 to 1 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--1"></span></td>
-                <td role="cell" data-label="Practical meaning">Thin cracks, mostly noticed indoors, which can normally be dealt with when the room is redecorated.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Thin cracks, mostly noticed indoors, which can normally be dealt with when the room is redecorated.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 2</td>
                 <td role="cell" data-label="Damage class">Slight</td>
-                <td class="mono" role="cell" data-label="Typical width">1 to 5 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">1 to 5 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--2"></span></td>
-                <td role="cell" data-label="Practical meaning">Noticeable cracks. Filling may be needed, outside mortar joints may need renewing, and doors or windows can begin to catch.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Noticeable cracks. Filling may be needed, outside mortar joints may need renewing, and doors or windows can begin to catch.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 3</td>
                 <td role="cell" data-label="Damage class">Moderate</td>
-                <td class="mono" role="cell" data-label="Typical width">5 to 15 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">5 to 15 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--3"></span></td>
-                <td role="cell" data-label="Practical meaning">Wider cracks that can let in weather, and nearby pipes may be damaged.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Wider cracks that can let in weather, and nearby pipes may be damaged.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 4</td>
                 <td role="cell" data-label="Damage class">Severe</td>
-                <td class="mono" role="cell" data-label="Typical width">15 to 25 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">15 to 25 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--4"></span></td>
-                <td role="cell" data-label="Practical meaning">Wide cracks with clear distortion, such as frames out of square. Sections of wall may need replacing.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Wide cracks with clear distortion, such as frames out of square. Sections of wall may need replacing.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 5</td>
                 <td role="cell" data-label="Damage class">Very Severe</td>
-                <td class="mono" role="cell" data-label="Typical width">&gt; 25 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">&gt; 25 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--5"></span></td>
-                <td role="cell" data-label="Practical meaning">Very wide cracking, where walls may lean and parts of the wall may need rebuilding.</td>
+                <td class="bre-means" role="cell" data-label="Practical meaning">Very wide cracking, where walls may lean and parts of the wall may need rebuilding.</td>
               </tr>
             </tbody>
           </table>
@@ -251,9 +241,9 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="split" data-animate>
           <div class="prose-narrow">
 <h2>Four checks every Essex homeowner can do in 10 minutes</h2>
             <p>
@@ -348,7 +338,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

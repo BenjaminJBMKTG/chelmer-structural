@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -71,7 +70,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -107,88 +106,60 @@
   <main id="main-content">
 
     <section class="hero-home">
-      <div class="container">
-        <div class="hero-home__grid">
-          <div>
+      <figure class="hero-photo"><picture>
+                <source srcset="/assets/avongard-tell-tale-crack-monitor.webp" type="image/webp">
+                <img src="/assets/avongard-tell-tale-crack-monitor.jpg" alt="Clear Avongard tell-tale gauge fixed across a gap in a stone wall." width="1200" height="900" fetchpriority="high">
+              </picture></figure>
+      <div class="container hero-top">
             <h1>Is that crack in your Essex home subsidence?</h1>
             <p class="lead">
               Most residential cracks on Essex London Clay are plaster shrinkage or seasonal flexing. Get an impartial diagnosis from a chartered structural engineer with no repair work to sell.
             </p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Survey</a>
-              <a class="btn btn-outline-dark" href="/crack-diagnosis-guide">Check BRE 251 Crack Widths</a>
+              <a class="btn btn-quiet" href="/crack-diagnosis-guide">Check BRE 251 Crack Widths</a>
+            </div>
+      </div>
+      <div class="container">
+        <div class="rule" id="bre-251-hero">
+          <div class="rule-read" aria-live="polite">
+            <p class="rule-mm"><output id="rule-mm" for="rule-range">3</output><span>mm</span></p>
+            <div>
+              <p class="rule-cat"><b id="rule-category">Cat 2</b> <span id="rule-width">1 to 5 mm</span></p>
+              <p id="rule-means">Noticeable cracks. Doors or windows can begin to catch, and outside mortar joints may need renewing.</p>
+            </div>
+            <div>
+              <p class="rule-cat">Sensible next step</p>
+              <p id="rule-next">Consider an independent engineer inspection if cracks are new, diagonal, or widening.</p>
             </div>
           </div>
-
-          <div class="hero-bre" id="bre-251-hero">
-            <p class="hero-bre__title">BRE Digest 251 crack-width categories</p>
-            <table class="hero-bre__table">
-              <caption class="visually-hidden">BRE Digest 251 crack categories 0 to 5, with typical crack width and what each category usually means</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Category</th>
-                  <th scope="col">Typical width</th>
-                  <th scope="col">What it usually means</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Cat 0</th>
-                  <td class="mono">&lt; 0.1 mm</td>
-                  <td>Hairline plaster marks only.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cat 1</th>
-                  <td class="mono">0.1 to 1 mm</td>
-                  <td>Fine internal cracks, rarely visible externally.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cat 2</th>
-                  <td class="mono">1 to 5 mm</td>
-                  <td>Noticeable cracks. Doors or windows can begin to catch, and outside mortar joints may need renewing.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cat 3</th>
-                  <td class="mono">5 to 15 mm</td>
-                  <td>Wider cracks that can let in weather, and nearby pipes may be damaged.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cat 4</th>
-                  <td class="mono">15 to 25 mm</td>
-                  <td>Wide cracks with clear distortion, such as walls out of plumb or windows out of square.</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cat 5</th>
-                  <td class="mono">&gt; 25 mm</td>
-                  <td>Very severe structural instability; risk of partial collapse.</td>
-                </tr>
-              </tbody>
-            </table>
-            <p class="hero-bre__note">Width alone does not prove active subsidence. <a href="#bre-251">See the full table with sensible next steps</a>.</p>
-          </div>
+          <label class="visually-hidden" for="rule-range">BRE Digest 251 crack width in millimetres</label>
+          <div class="scale">
+              <div class="bands" aria-hidden="true"><i></i><i><em>Cat 1</em></i><i><em>Cat 2</em></i><i><em>Cat 3</em></i><i><em>Cat 4</em></i><i><em>Cat 5</em></i></div>
+              <input id="rule-range" type="range" min="0" max="30" step="0.1" value="3">
+              <div class="ticks" aria-hidden="true"><span>0</span><span>1</span><span>5</span><span>15</span><span>25</span></div>
+            </div>
+          <p class="rule-note"><span>Drag to your crack width</span><span>Width alone does not prove active subsidence. <a href="#bre-251">See the full table with sensible next steps</a>.</span></p>
         </div>
+        <p class="photo-credit">Tell-tale crack monitor fixed across a gap in the stonework of Penrhyn Bridge, Bangor. <span>Photo: <a href="https://commons.wikimedia.org/wiki/File:An_Avongard_Tell-Tale_gauge_on_Penrhyn_Bridge_at_Porth_Penrhyn,_Bangor_-_geograph.org.uk_-_7756137.jpg">Meirion</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized and darkened.</span></p>
+        <p class="service-note">Inspections are carried out by independent chartered engineers (IStructE / ICE) who provide an independent written report, no underpinning or repair work is sold, and the typical survey fee is &pound;625 to &pound;1,725.</p>
       </div>
     </section>
 
-    <div class="service-note">
-      <div class="container">
-        <p>Inspections are carried out by independent chartered engineers (IStructE / ICE) who provide an independent written report, no underpinning or repair work is sold, and the typical survey fee is &pound;625 to &pound;1,725.</p>
-      </div>
-    </div>
-
-    <section class="section section--chalk">
-      <div class="container">
-        <div class="section-header" data-animate>
-          <div>
-<h2>London Clay shrinks in hot summers and swells in wet winters</h2>
-          </div>
-          <p class="lead">
+    <section class="section clay">
+      <figure class="content-photo">
+            <picture>
+              <source srcset="/assets/stepped-diagonal-crack-brick-wall.webp" type="image/webp">
+              <img src="/assets/stepped-diagonal-crack-brick-wall.jpg" alt="Stepped diagonal crack running through brickwork from below a window down to a brick arch." width="1200" height="1202" loading="lazy" decoding="async">
+            </picture>
+            <figcaption>Historic photograph of a stepped diagonal crack in a brick facade in Oudshoorn, Netherlands. <span>Photo: <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Gerard Dukker (Rijksdienst voor het Cultureel Erfgoed)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Detail_gevel_(scheur_boven_de_ingang)_-_Oudshoorn_-_20180510_-_RCE.jpg">Wikimedia Commons</a>. Resized and cropped.</span></figcaption>
+          </figure>
+      <div class="clay__text">
+        <h2>London Clay shrinks in hot summers and swells in wet winters</h2>
+        <p class="lead">
             A large swathe of Essex sits on deep London Clay and Claygate Beds. Scientists including the British Geological Survey name Essex alongside London and Kent among the UK counties most exposed to clay shrink-swell movement after dry summers.
           </p>
-        </div>
-
-        <div class="grid-asym" data-animate>
-          <div class="diagnostic-list">
+        <div class="diagnostic-list">
             <div class="diagnostic-row">
               <div class="diagnostic-row__label">Stepped diagonal</div>
               <div>
@@ -218,11 +189,10 @@
               </div>
             </div>
           </div>
-        </div>
       </div>
     </section>
 
-    <section class="section section--flint" id="bre-251">
+    <section class="section" id="bre-251">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -235,6 +205,7 @@
 
         <div class="bre-table-wrap" data-animate>
           <table role="table" class="bre-table">
+            <caption class="visually-hidden">BRE Digest 251 crack categories 0 to 5, with typical crack width and what each category usually means</caption>
             <thead role="rowgroup">
               <tr role="row">
                 <th role="columnheader">Category</th>
@@ -247,44 +218,44 @@
             <tbody role="rowgroup">
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 0</td>
-                <td class="mono" role="cell" data-label="Typical width">&lt; 0.1 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">&lt; 0.1 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--0" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Hairline plaster marks only.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Hairline plaster marks only.</td>
                 <td role="cell" data-label="Sensible next step">Ignore or fill during routine decorating.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 1</td>
-                <td class="mono" role="cell" data-label="Typical width">0.1 to 1 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">0.1 to 1 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--1" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Fine internal cracks, rarely visible externally.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Fine internal cracks, rarely visible externally.</td>
                 <td role="cell" data-label="Sensible next step">Photograph with a ruler and date; check again in 6 months.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 2</td>
-                <td class="mono" role="cell" data-label="Typical width">1 to 5 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">1 to 5 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--2" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Noticeable cracks. Doors or windows can begin to catch, and outside mortar joints may need renewing.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Noticeable cracks. Doors or windows can begin to catch, and outside mortar joints may need renewing.</td>
                 <td role="cell" data-label="Sensible next step">Consider an independent engineer inspection if cracks are new, diagonal, or widening.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 3</td>
-                <td class="mono" role="cell" data-label="Typical width">5 to 15 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">5 to 15 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--3" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Wider cracks that can let in weather, and nearby pipes may be damaged.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Wider cracks that can let in weather, and nearby pipes may be damaged.</td>
                 <td role="cell" data-label="Sensible next step">Book an independent structural engineer survey and check drains promptly.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 4</td>
-                <td class="mono" role="cell" data-label="Typical width">15 to 25 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">15 to 25 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--4" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Wide cracks with clear distortion, such as walls out of plumb or windows out of square.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Wide cracks with clear distortion, such as walls out of plumb or windows out of square.</td>
                 <td role="cell" data-label="Sensible next step">Prompt chartered structural engineer assessment required.</td>
               </tr>
               <tr role="row">
                 <td class="mono" role="cell" data-label="Category">Cat 5</td>
-                <td class="mono" role="cell" data-label="Typical width">&gt; 25 mm</td>
+                <td class="mono bre-width" role="cell" data-label="Typical width">&gt; 25 mm</td>
                 <td class="crack-bar-cell" role="cell" data-label="Visual scale"><span class="crack-bar crack-bar--5" aria-hidden="true"></span></td>
-                <td role="cell" data-label="What it usually means">Very severe structural instability; risk of partial collapse.</td>
+                <td class="bre-means" role="cell" data-label="What it usually means">Very severe structural instability; risk of partial collapse.</td>
                 <td role="cell" data-label="Sensible next step">Urgent structural engineer inspection; make unsafe areas clear.</td>
               </tr>
             </tbody>
@@ -292,14 +263,14 @@
         </div>
 
         <div class="cta-row">
-          <a class="btn btn-outline-dark" href="/crack-diagnosis-guide">Read the Full Crack Diagnosis Guide</a>
+          <a class="btn btn-quiet" href="/crack-diagnosis-guide">Read the Full Crack Diagnosis Guide</a>
         </div>
       </div>
     </section>
 
-    <section class="section section--slate">
+    <section class="section">
       <div class="container">
-        <div class="grid-asym" data-animate>
+        <div class="sheet-grid" data-animate>
           <div>
 <h2>Why independent engineers beat free repair quotes</h2>
             <p class="lead">Across the UK, Association of British Insurers (ABI) figures recorded 13,000 domestic subsidence claims in Q3 2026, with an average claim value of &pound;20,000 in Q2 2026. 
@@ -314,19 +285,12 @@
             <div class="cta-row">
               <a class="btn btn-primary" href="/subsidence-survey-costs-essex">See Essex Survey Costs</a>
             </div>
-            <figure class="content-photo">
-              <picture>
-                <source srcset="/assets/avongard-tell-tale-crack-monitor.webp" type="image/webp">
-                <img src="/assets/avongard-tell-tale-crack-monitor.jpg" alt="Clear Avongard tell-tale gauge fixed across a gap in a stone wall." width="1200" height="900" loading="lazy" decoding="async">
-              </picture>
-              <figcaption>Tell-tale crack monitor fixed across a gap in the stonework of Penrhyn Bridge, Bangor. <span class="content-photo__credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:An_Avongard_Tell-Tale_gauge_on_Penrhyn_Bridge_at_Porth_Penrhyn,_Bangor_-_geograph.org.uk_-_7756137.jpg">Meirion</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a>, via Geograph. Resized.</span></figcaption>
-            </figure>
           </div>
 
           <div class="monitor-sheet" id="crack-monitoring-sheet">
             <div class="monitor-sheet__head">
               <h3 class="monitor-sheet__title">Crack-monitoring sheet</h3>
-              <button type="button" class="btn btn-outline-dark monitor-sheet__print" onclick="window.print()">Print this sheet</button>
+              <button type="button" class="btn monitor-sheet__print" onclick="window.print()">Print this sheet</button>
             </div>
             <p class="monitor-sheet__intro">A blank sheet for your own dated record. Measure each crack at the same point each time and note the width in millimetres.</p>
             <div class="monitor-sheet__fields">
@@ -362,7 +326,7 @@
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
         <div class="section-header" data-animate>
           <div>
@@ -418,6 +382,7 @@
           </a>
         </div>
 
+        <div class="notes">
         <div class="local-note" data-animate>
           <h3>Chelmsford: valley gravels, London Clay and missing lintels</h3>
           <p>Chelmsford homes straddle two very different ground conditions. Properties along Old Moulsham and the central Chelmer valley often sit on river terrace sands and gravels, where broken Victorian clay drains can wash fine soil away beneath shallow brick footings. Step uphill into Springfield, Great Baddow, Galleywood or Danbury, and you move onto deep London Clay and Claygate Beds that shrink sharply during dry Essex summers.</p>
@@ -428,16 +393,15 @@
           <h3>Buying a house with previous movement</h3>
           <p>Use our <a href="/buying-house-with-subsidence-essex-checklist">printable checklist for buying a house with subsidence</a> to track the documents and answers you need from the seller before exchange.</p>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack" data-animate>
-<h2>Straight answers before you book</h2>
-        </div>
-
-        <div class="faq-list" data-animate>
+        <div class="faq">
+          <h2>Straight answers before you book</h2>
+          <div class="faq-list" data-animate>
           <details>
             <summary>How much does an independent subsidence survey cost in Essex?</summary>
             <p>Checkatrade figures put a specific structural engineer inspection for suspected subsidence between &pound;625 and &pound;1,725, with an average of &pound;1,175. A focused single-defect inspection on a small house sits toward the lower end; larger period homes or full multi-elevation reports sit higher.</p>
@@ -455,12 +419,13 @@
             <p>When you submit an enquiry asking to be introduced to an independent engineer or surveyor, we may receive a referral fee from the firm that accepts the introduction. You pay nothing to us, and any survey fee is agreed directly between you and the engineer.</p>
           </details>
         </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section--slate">
+    <section class="section closing">
       <div class="container">
-        <div class="section-header" style="margin-bottom: 0;" data-animate>
+        <div class="section-header" data-animate>
           <div>
 <h2>Need an impartial engineer to look at a crack in Essex?</h2>
           </div>
@@ -533,7 +498,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>
@@ -541,6 +506,7 @@
   </footer>
 
   <script src="script.js" defer></script>
+  <script src="crack-rule.js" defer></script>
   <script src="/ab-leads.js" data-site="chelmer-structural" defer></script>
 </body>
 </html>

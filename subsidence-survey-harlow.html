@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -127,7 +126,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -162,28 +161,27 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <a href="/areas-covered">Essex Areas</a> <span>/</span> <span>Harlow</span>
         </nav>
-        <div class="hero-split__grid">
+        <div class="split">
           <div>
-            <div class="eyebrow-postcodes"><span class="postcode-pill">CM17, CM18, CM19, CM20</span></div>
             <h1>Harlow subsidence survey: checking cracks, clay and trees</h1>
             <p class="lead">A Harlow subsidence survey finds out whether cracks come from the ground moving beneath your home or from a defect in the building itself. Much of the town stands on glacial boulder clay mixed with layers of sand and gravel, often above London Clay. We can introduce you to an independent engineer for homes across CM17 to CM20.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Harlow Survey</a>
-              <a class="btn btn-outline-dark" href="#ground">See Harlow Ground Conditions</a>
+              <a class="btn btn-quiet" href="#ground">See Harlow Ground Conditions</a>
             </div>
-            <p style="margin-top: var(--space-4); font-size: 0.9rem;">Published by Chelmer Structural on <time datetime="2026-12-28">28 December 2026</time></p>
+            <p class="published">Published by Chelmer Structural on <time datetime="2026-12-28">28 December 2026</time></p>
           </div>
           <aside class="fact-sheet" aria-label="Harlow geology and housing reference">
             <div class="fact-sheet__title">Harlow ground reference</div>
             <dl class="fact-sheet__list">
               <div class="fact-sheet__row">
                 <dt>Postcodes covered</dt>
-                <dd class="mono">CM17, CM18, CM19, CM20</dd>
+                <dd class="mono reading">CM17, CM18, CM19, CM20</dd>
               </div>
               <div class="fact-sheet__row">
                 <dt>Primary subsoil</dt>
@@ -195,7 +193,7 @@
               </div>
               <div class="fact-sheet__row">
                 <dt>Typical survey fee</dt>
-                <dd><span class="mono">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
+                <dd><span class="mono reading">&pound;625 to &pound;1,725</span> for an independent chartered structural engineer inspection.</dd>
               </div>
             </dl>
           </aside>
@@ -203,9 +201,9 @@
       </div>
     </section>
 
-    <section class="section section--chalk" id="ground">
+    <section class="section" id="ground">
       <div class="container">
-        <div class="grid-asym">
+        <div class="split">
           <div class="prose-narrow">
 <h2>Ground conditions behind Harlow subsidence</h2>
             <p>Harlow's ground changes over short distances, so the foundations under a neighbouring house may sit on different soil from yours. The <a href="https://webapps.bgs.ac.uk/memoirs/docs/B01647.html">British Geological Survey's 1987 memoir for Epping</a> describes a complex sequence of glacial deposits across the New Town. Chalky boulder clay alternates with lenses of sand and gravel, usually above London Clay.</p>
@@ -213,7 +211,7 @@
             <p>Clay shrinks when it dries and swells when it takes up water again. If one part of a house loses support, the walls can crack diagonally, often starting at the corners of windows or doors. Sand and gravel drain more freely, but water leaking from a damaged drain can wash fine soil out of loose ground.</p>
           </div>
 
-          <aside class="card">
+          <aside class="card card--places">
             <div class="card__tag">Localities covered (CM17 to CM20)</div>
             <h3>Neighbourhoods across Harlow</h3>
             <p>Independent structural engineer referrals cover Harlow and its surrounding villages, including:</p>
@@ -227,10 +225,17 @@
           </aside>
         </div>
 
-        <div style="margin-top: var(--space-10);">
+        <div class="bore-records">
           <h3>What boreholes recorded in different parts of Harlow</h3>
           <p>These historical records from the BGS memoir show how much the layers vary. They describe individual boreholes, not every property in the neighbourhood.</p>
-          <div class="data-table-wrap" style="margin: var(--space-6) 0;">
+          <div class="bores" aria-hidden="true">
+            <div class="bore"><p class="bore__name">The Pinnacles, west Harlow</p><div class="bore__log"><div class="bore__layer soil-clay" style="--m:1.83"><span><b>1.83 m</b> boulder clay</span></div><div class="bore__layer soil-sand" style="--m:1.06"><span><b>1.06 m</b> clayey sand and gravel</span></div><div class="bore__layer soil-clay" style="--m:1.07"><span><b>1.07 m</b> chalky boulder clay</span></div><div class="bore__layer soil-more soil-sand"><span>more sand and gravel</span></div></div></div>
+            <div class="bore"><p class="bore__name">The High</p><div class="bore__log"><div class="bore__layer soil-sand" style="--m:3.7"><span><b>3.7 m</b> clayey sand and gravel</span></div><div class="bore__layer soil-clay" style="--m:1.8"><span><b>1.8 m</b> hard, dry, chalky clay</span></div></div></div>
+            <div class="bore"><p class="bore__name">Netteswell</p><div class="bore__log"><div class="bore__layer soil-clay" style="--m:2.0"><span><b>2.0 m</b> brown clay with chalk and flints</span></div><div class="bore__layer soil-more soil-sand"><span>sand</span></div></div></div>
+            <div class="bore"><p class="bore__name">Latton Priory</p><div class="bore__log"><div class="bore__layer soil-clay" style="--m:3.7"><span><b>3.7 m</b> boulder clay</span></div><div class="bore__layer soil-more soil-london"><span>London Clay</span></div></div></div>
+            <div class="bore"><p class="bore__name">North of Harlowbury</p><div class="bore__log"><div class="bore__layer soil-silt" style="--m:7.4"><span><b>7.4 m</b> alluvium with gravel at its base</span></div><div class="bore__layer soil-softsilt" style="--m:7.8"><span><b>7.8 m</b> soft sandy silt</span></div></div></div>
+          </div>
+          <div class="data-table-wrap">
             <table role="table" class="data-table">
               <thead role="rowgroup">
                 <tr role="row">
@@ -270,97 +275,107 @@
           </div>
         </div>
 
-        <div class="prose-narrow">
-          <h3 style="margin-top: var(--space-8);">From the Stort valley to Harlow Common</h3>
+        <div class="part part--sub">
+          <div class="part__head"><h3>From the Stort valley to Harlow Common</h3></div>
+          <div class="part__body">
           <p>The upper boulder clay caps much of the higher ground in the New Town. Lower down, boulder clay appears along Canons Brook and the southern side of the Stort valley. In Netteswell, Latton and Tye Green, BGS found thinner till, with glacial sand and gravel exposed along Todd Brook.</p>
           <p>Further south, London Clay comes to the surface near Harlow Common and Potter Street. North of the town, the Stort has alluvium (river-deposited clay, silt, sand and gravel) and two levels of sand and gravel terraces. BGS also recorded a deep buried channel beneath the Stort valley between Spellbrook and Old Harlow. Near Harlowbury, soft silts fill part of that channel.</p>
           <p>For a house near the Stort, ask the engineer to consider compressible soft ground and made ground as well as clay shrinkage. For a house on the southern edge towards Epping, seasonal drying of London Clay is more likely to be part of the investigation. You can compare these conditions with other parts of the county in our <a href="/areas-covered">Essex geology and areas guide</a>.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="prose-narrow">
-<h2>Cracks in Harlow houses of different ages</h2>
+        <div class="part">
+          <div class="part__head"><h2>Cracks in Harlow houses of different ages</h2></div>
+          <div class="part__body">
           <p>Harlow was designated a New Town in 1947. Frederick Gibberd's plan placed housing groups among retained woods, tree belts and old hedgerows, as described in the <a href="https://www.gibberd.com/projects/harlow-master-plan">Gibberd practice's account of the master plan</a>. Those early houses are now more than 70 years old, and many of the trees around them have grown considerably.</p>
 
-          <h3 style="margin-top: var(--space-8);">Early New Town terraces in Mark Hall</h3>
+          <h3>Early New Town terraces in Mark Hall</h3>
           <p>Mark Hall North was the first neighbourhood completed in Harlow and became a conservation area in 1987. The council's <a href="https://www.harlow.gov.uk/sites/default/files/documents/Mark%20Hall%20North%20character%20appraisal%20and%20management%20proposals.pdf">October 2022 conservation area appraisal</a> records the houses in Stackfield as built between April 1950 and October 1952. They are terraces of four, with brick ground floors, rendered panels and black timber cladding upstairs.</p>
           <p>In Tany's Dell and The Chantry, Fry Drew &amp; Partners designed longer terraces built from 1950 to 1953. The terraces in Tany's Dell have between three and 17 houses, with single-sloping roofs. The walls combine exposed brick with render.</p>
           <p>On these houses, first establish whether a crack is only in the render or cladding, or continues through the brickwork. Check the inside of the same wall. In a long terrace, note whether neighbouring homes have similar cracks and whether the damage follows a straight joint between materials. A straight crack along a joint can result from thermal movement, whereas a stepped crack that widens towards the top may point to foundation movement.</p>
           <p>The age of a house does not reveal its foundation depth. If the engineer needs to know how deep the footings go, they may recommend a small trial pit beside the affected wall.</p>
 
-          <h3 style="margin-top: var(--space-8);">Older buildings in Old Harlow</h3>
+          <h3>Older buildings in Old Harlow</h3>
           <p>Old Harlow predates the New Town. <a href="https://www.harlow.gov.uk/news/historic-churchgate-street-set-be-better-protected">Harlow Council describes Churchgate Street</a> as containing buildings from the 18th and 19th centuries and earlier, including several listed buildings. Its conservation area dates from 1969.</p>
           <p>In an old building, uneven floors and distorted frames may have been there for decades. Look for fresh breaks in old repairs, displaced plaster and doors that have only recently started to catch. Before opening up walls or replacing finishes in a listed building or conservation area, check with Harlow Council whether the work needs consent.</p>
 
-          <h3 style="margin-top: var(--space-8);">Later estates, flats and extensions</h3>
+          <h3>Later estates, flats and extensions</h3>
           <p>Harlow continued to grow with Sumners and Katherines in the 1970s, followed by Church Langley and Newhall. Newer homes can still crack, particularly where an extension, porch or garage meets the original building. The two parts may have foundations at different depths or on different soil layers.</p>
           <p>If you live in a flat, such as one of the two-storey blocks in Mark Hall North, tell the freeholder or managing agent about cracks in shared walls. Ask whether other flats in the block have the same damage. An inspection limited to one flat may miss the full pattern.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="prose-narrow">
-<h2>Harlow trees and the risk of clay movement</h2>
+        <div class="part">
+          <div class="part__head"><h2>Harlow trees and the risk of clay movement</h2></div>
+          <div class="part__body">
           <p>Roots usually affect buildings on clay by taking water out of the soil, rather than by pushing against the foundations. <a href="https://nhbc-standards.co.uk/2024/4-foundations/4-2-building-near-trees/4-2-4-the-effects-of-trees-on-shrinkable-soils/">NHBC Standards chapter 4.2 (2024)</a> lists oaks, poplars, willows, elms and hawthorn among the broad-leaved trees with high water demand. It also notes that glacial tills are mixed soils, so their tendency to shrink should be established from soil samples.</p>
           <p>In Mark Hall North, the council retained the parkland of the former Mark Hall estate. Its appraisal describes small front gardens facing grass with mature trees in Broomfield, Dovehouse Croft and Great Plumtree. When recording trees near a crack, include those on public grass and in neighbouring gardens, not just your own.</p>
 
-          <h3 style="margin-top: var(--space-8);">Find out who owns the tree before cutting it</h3>
+          <h3>Find out who owns the tree before cutting it</h3>
           <p><a href="https://www.harlow.gov.uk/environment-and-animals/tree-maintenance">Harlow Council maintains trees</a> on council-owned land, including housing estates and open spaces, but not trees in tenants' gardens. Trees on private land are the owner's or tenant's responsibility. Trees on land owned by Essex County Council should be reported to that council.</p>
           <p>Under <a href="https://www.harlow.gov.uk/planning-and-building-control/trees-and-hedges/works-protected-trees">Harlow Council's protected tree rules</a>, you must give six weeks' written notice before working on a protected tree in a conservation area. The council applies this to conservation area trees with a trunk diameter of 75 mm or more. A tree with a Tree Preservation Order needs an application, and the council says it will decide within eight weeks.</p>
           <p>Do not fell a tree just because a crack has appeared nearby. <a href="https://nhbc-standards.co.uk/2024/4-foundations/4-2-building-near-trees/4-2-10-heave-precautions/">NHBC explains that clay can swell</a> after trees or hedgerows are removed and the soil regains moisture. This upward movement is called heave, and it can lift floors and foundations. Read more about <a href="/tree-roots-london-clay">tree roots and clay heave</a> before arranging any work.</p>
 
-          <h3 style="margin-top: var(--space-8);">Check drains and rainwater outlets</h3>
+          <h3>Check drains and rainwater outlets</h3>
           <p>Walk around the outside of the house during or just after rain. Look for overflowing gutters, downpipes that discharge beside the wall, sunken paving and persistently wet patches. Harlow Council's landscape study notes that many front gardens in Glebelands have been turned into parking. If your garden has been paved, check where the rainwater now goes.</p>
           <p>Water can also make clay swell. <a href="https://www.bgs.ac.uk/geology-projects/shallow-geohazards/clay-shrink-swell/">BGS lists leaking water pipes and drains</a> among the causes of short-term ground movement. A CCTV drain survey can confirm a leak if the crack pattern or damp ground suggests one.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="prose-narrow">
-<h2>What to expect from a Harlow subsidence survey</h2>
+        <div class="part">
+          <div class="part__head"><h2>What to expect from a Harlow subsidence survey</h2></div>
+          <div class="part__body">
           <p>An engineer will map the cracks, check whether walls and floors are distorted, and look at trees, slopes and drainage. Depending on those findings, the next step may be monitoring, a drain survey or a trial pit with soil samples. Because Harlow's soil layers vary, ask for any trial pit to record the soil directly beneath the foundation.</p>
           <p>Before the visit, you can prepare the following:</p>
-          <ol style="padding-left: 1.4rem; margin: var(--space-4) 0;">
-            <li style="margin-bottom: var(--space-3);">Photograph each crack with a ruler beside it and write down the date. Use our <a href="/crack-diagnosis-guide">crack width and diagnosis guide</a> to describe what you see.</li>
-            <li style="margin-bottom: var(--space-3);">Note when you first saw the damage and whether doors or windows stick at certain times of year.</li>
-            <li style="margin-bottom: var(--space-3);">Sketch nearby trees, including stumps and any trees removed in recent years, with approximate distances from the house.</li>
-            <li style="margin-bottom: var(--space-3);">Gather previous survey reports, extension plans and records of drain repairs.</li>
+          <ol class="number-list">
+            <li>Photograph each crack with a ruler beside it and write down the date. Use our <a href="/crack-diagnosis-guide">crack width and diagnosis guide</a> to describe what you see.</li>
+            <li>Note when you first saw the damage and whether doors or windows stick at certain times of year.</li>
+            <li>Sketch nearby trees, including stumps and any trees removed in recent years, with approximate distances from the house.</li>
+            <li>Gather previous survey reports, extension plans and records of drain repairs.</li>
           </ol>
           <p>Leave cracks unfilled until the engineer has seen them, unless water is getting in or there is an immediate safety risk. Filling hides the evidence. If a wall is bulging, a crack is opening quickly, or part of the building appears unstable, keep people away from the affected area and seek urgent professional help.</p>
 
-          <h3 style="margin-top: var(--space-8);">Buying a Harlow home with cracks</h3>
+          <h3>Buying a Harlow home with cracks</h3>
           <p>If a buyer's survey recommends further investigation, arrange it before exchanging contracts. Ask the engineer to say whether the movement appears active and what further tests, if any, are needed. Our guide to <a href="/pre-purchase-structural-survey">structural surveys before buying</a> explains when a specific inspection is useful.</p>
+          </div>
         </div>
 
-        <div class="grid-2" style="margin-top: var(--space-10);">
-          <div class="card">
-            <div class="card__tag">Survey costs</div>
+        <div class="rows">
+          <div class="row">
+            <div>Survey costs</div>
             <h3>Agreeing the scope and fee</h3>
+            <div>
             <p>The engineer you instruct will quote directly. Ask whether the fee includes a written report and whether monitoring, drain surveys or soil tests cost extra. See our <a href="/subsidence-survey-costs-essex">Essex survey cost guide</a> for typical fees.</p>
+            </div>
           </div>
-          <div class="card">
-            <div class="card__tag">Referral and compliance notice</div>
+          <div class="row">
+            <div>Referral and compliance notice</div>
             <h3>How our referrals work</h3>
+            <div>
             <p>We refer enquiries to independent chartered structural engineers and building surveyors who do not sell underpinning or resin injection. We may receive a referral fee when a firm accepts an introduction. You pay no extra fee to us. We do not handle, manage or advise on insurance claims.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack">
-<h2>Frequently asked questions about Harlow subsidence</h2>
-        </div>
-
-        <div class="faq-list">
+        <div class="faq">
+          <h2>Frequently asked questions about Harlow subsidence</h2>
+          <div class="faq-list">
           <details>
             <summary>Does every crack in a 1950s Harlow house mean subsidence?</summary>
             <p>No. Render and plaster can crack as they dry or change temperature, and corrosion above windows can lift brickwork. A crack deserves closer attention if it passes through the wall, widens over time, or appears with sticking doors or uneven floors.</p>
@@ -378,16 +393,19 @@
             <p>No. Chelmer Structural introduces homeowners and buyers to independent engineers and surveyors. We do not handle, manage or advise on insurance claims. Contact your buildings insurer directly about your policy.</p>
           </details>
         </div>
-
-        <div class="prose-narrow" style="margin-top: var(--space-10);">
-          <h2>Request an independent survey in Harlow</h2>
-          <p>Send us your postcode, the approximate age of the property and a description of the cracks. We will pass your enquiry to an independent engineer or surveyor covering Harlow.</p>
         </div>
-        <div class="cta-row" style="margin-top: var(--space-6);">
+      </div>
+    </section>
+
+    <section class="section closing">
+      <div class="container closing-text">
+        <h2>Request an independent survey in Harlow</h2>
+          <p>Send us your postcode, the approximate age of the property and a description of the cracks. We will pass your enquiry to an independent engineer or surveyor covering Harlow.</p>
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Harlow Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-loughton-epping">Loughton &amp; Epping</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-brentwood">Brentwood</a>
-          <a class="btn btn-outline-dark" href="/areas-covered">All Essex Areas</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-loughton-epping">Loughton &amp; Epping</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-brentwood">Brentwood</a>
+          <a class="btn btn-quiet" href="/areas-covered">All Essex Areas</a>
         </div>
       </div>
     </section>
@@ -451,7 +469,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

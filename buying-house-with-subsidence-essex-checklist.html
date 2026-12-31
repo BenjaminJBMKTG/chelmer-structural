@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
     <script type="application/ld+json">
 {
@@ -71,7 +70,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -105,30 +104,32 @@
   </div>
 <main id="main-content">
 
-    <section class="hero-brief buyer-hero">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <span>Buyer's subsidence checklist</span>
         </nav>
-        <div class="prose-narrow">
+        <div class="hero-tool">
           <h1>Buying a house with subsidence in Essex: a checklist before exchange</h1>
+          <div>
           <p class="lead">When buying a house with subsidence, ask for the records that show what caused the movement, what was done to stop it and whether the building has stayed stable. Request them as soon as your offer is accepted, and resolve any gaps before you exchange contracts.</p>
           <p>A freshly filled crack in a Chelmsford house might follow a leaking drain under the rear of the house, a dry summer beside an oak, or a tree that was removed years ago. The paperwork tells you which of these was investigated.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#checklist">Open the printable checklist</a>
-            <a class="btn btn-outline-dark" href="/contact">Request a survey</a>
+            <a class="btn btn-quiet" href="/contact">Request a survey</a>
           </div>
-          <p class="buyer-date">Published by Chelmer Structural on <time datetime="2026-12-30">30 December 2026</time></p>
+          <p class="published">Published by Chelmer Structural on <time datetime="2026-12-30">30 December 2026</time></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--flint section--compact" id="checklist">
+    <section class="section" id="checklist">
       <div class="container">
         <div class="monitor-sheet buyer-checklist">
           <div class="monitor-sheet__head">
             <h2 class="monitor-sheet__title">Pre-exchange subsidence checklist for buyers</h2>
-            <button type="button" class="btn btn-outline-dark monitor-sheet__print" onclick="window.print()">Print this checklist</button>
+            <button type="button" class="btn monitor-sheet__print" onclick="window.print()">Print this checklist</button>
           </div>
           <p class="monitor-sheet__intro">Tick each item once you have received and read the document or answer. Mark anything that does not apply to the property as not applicable.</p>
           <div class="buyer-checklist__fields">
@@ -194,37 +195,49 @@
       </div>
     </section>
 
-    <section class="section section--chalk buyer-body">
+    <section class="section buyer-body">
       <div class="container">
-        <div class="buyer-guide prose-narrow">
-
-          <h2 id="ta6">Compare the seller's answers with what you can see</h2>
+        <div class="part">
+          <div class="part__head"><h2 id="ta6">Compare the seller's answers with what you can see</h2></div>
+          <div class="part__body">
           <p>Most sellers in England and Wales complete the Law Society's TA6 property information form. According to the <a href="https://www.lawsociety.org.uk/topics/property/ta6-6th-edition">Law Society</a>, its sixth edition replaced the fourth and fifth editions on 30 March 2026, although transactions that started earlier may still use an older version.</p>
           <p>Read the form against the other documents your solicitor receives. Look at what the seller has said about alterations, guarantees, insurance history, protected trees, drainage and disputes with neighbours. A note that underpinning was carried out, for example, should lead to a request for the plans, even if no guarantee remains.</p>
           <p>The seller answers from what they know. An executor or a recent owner may know little about repairs carried out decades earlier, and the sixth edition allows more answers along the lines of "not known". Ask your solicitor to raise a separate written enquiry about subsidence, heave (upward movement of the ground) and other structural movement, whatever the form says.</p>
           <p>At your next viewing, take note of patched render, new plaster on a single wall, and doors that catch. Ask when each area was last repaired and why. New decoration does not prove that anything was hidden, but it can make an older crack hard to date.</p>
           <p>Ask the seller, through your solicitor, whether any buildings insurance claim was made because of the movement. Tell your own insurer about the history and ask what buildings cover it will provide. Ask these questions before exchange. If some investigation records were kept by the seller's insurer, ask the seller whether they can obtain copies.</p>
-
-          <h2 id="engineer-reports">Request engineer reports and crack-monitoring records</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="engineer-reports">Request engineer reports and crack-monitoring records</h2></div>
+          <div class="part__body">
           <p>Ask for the full set of reports rather than the final letter alone. The first investigation should describe the damage and the suspected cause. Later reports should say what happened after the repairs. Check that each document gives the right address, and ask for missing appendices such as borehole logs or trial pit photographs.</p>
           <p>A certificate of structural adequacy is usually a structural engineer's written opinion on the building. It records whether the building, or the part inspected, was considered adequate on the day it was assessed. Read its wording. Some certificates cover only the repaired wall or the underpinning, and some require ongoing work, such as keeping a tree pruned.</p>
           <p>Check who the report was written for. Ask your solicitor whether you and your lender can rely on a report prepared for the seller or a previous owner. If the latest report is several years old, or the cracks you see are not described in it, a <a href="/pre-purchase-structural-survey">pre-purchase structural inspection</a> can give you a current assessment.</p>
           <p><a href="https://www.rics.org/consumer-guides/subsidence">RICS</a> says cracks may need to be measured and monitored for as long as 12 months, or longer in extreme cases. A record covering both a dry summer and a wet winter shows more than two readings taken a few weeks apart.</p>
           <p>Each record should show where the crack was measured and how wide it was in millimetres. Some engineers also record changes in floor or wall levels. Use the <a href="/crack-diagnosis-guide">crack diagnosis guide</a> to compare the recorded patterns with what you can see. If monitoring is still going on, our <a href="/crack-monitoring-sheet-essex">crack monitoring sheet</a> shows what a dated record should contain. If the last reading was taken before repairs finished, ask whether anyone checked the house afterwards.</p>
-
-          <h2 id="drains">Get the full CCTV drain survey</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="drains">Get the full CCTV drain survey</h2></div>
+          <div class="part__body">
           <p>Request the CCTV drain survey report and ask for the footage as well. A summary saying the drains are satisfactory does not tell you which pipes the camera entered. Look for a plan or a list of inspection chambers, and note any runs that were blocked, inaccessible or left out.</p>
           <p>Some older Essex houses still have salt-glazed clay drains. Post-war homes in Basildon, Harlow and Wickford may have pitch fibre pipes, which can deform with age. The <a href="/leaking-drains-subsidence-essex">guide to leaking drains and subsidence</a> explains how these pipes fail and how a leak affects different soils.</p>
           <p>If repairs were made, ask for the invoice and any camera check carried out afterwards. Find out whether the repaired pipe was directly beside the damaged wall. A moving house can also crack a rigid drain, so the engineer's report should explain which is thought to have happened first.</p>
           <p>Ask about leaking water mains, overflowing gutters and rainwater downpipes that discharge beside the foundations. Ask your solicitor to check the title documents and drainage search for shared drains.</p>
-
-          <h2 id="trees">Ask about standing and felled trees</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="trees">Ask about standing and felled trees</h2></div>
+          <div class="part__body">
           <p>London Clay shrinks as it dries and swells as it takes water back up. Oaks, hornbeams, willows and poplars can draw a great deal of water from it during the growing season. Ask the seller which trees and hedges stand near the affected walls, including those in neighbouring gardens, along the street or at the edge of woodland.</p>
           <p>Ask separately about felled trees. Once a large tree has gone, dry clay can regain moisture and lift the foundations or floor. This heave can continue long after the stump has gone. Ask what was removed, when it happened and whether an engineer assessed the risk of heave.</p>
           <p>Old photographs, earlier estate agent listings and stumps in the garden can help you spot a missing tree. If the engineer blamed a particular tree, ask for any root identification tests and the arboriculturist's report. Find out whether the stability of the house depends on regular pruning, and who agreed to carry it out.</p>
           <p>Trees may be protected by a tree preservation order or stand in a conservation area, which affects what work you can do. GOV.UK explains the <a href="https://www.gov.uk/guidance/tree-preservation-orders-and-trees-in-conservation-areas">rules for protected trees</a>. Do not assume that a tree your survey flags could simply be cut down. Read more about <a href="/tree-roots-london-clay">tree roots on London Clay</a> before deciding what to do about any tree mentioned in the reports.</p>
-
-          <h2 id="underpinning">Buying a house with subsidence and previous underpinning</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="underpinning">Buying a house with subsidence and previous underpinning</h2></div>
+          <div class="part__body">
           <p>Underpinning strengthens or deepens existing foundations. Some houses were only partly underpinned, for instance beneath one corner or bay. Ask for the design drawings and any record of the completed work showing the actual extent and depth of the work. The same request applies to piles, resin injection and other ground treatments.</p>
           <p>Compare that plan with the walls today. Pay attention to the point where a strengthened foundation meets the original one, and to any extension built afterwards. If you plan to extend, change the drainage or remove a tree, ask an engineer whether that would affect the earlier repairs.</p>
           <p>Request every guarantee and warranty. Read the expiry date and check whether the guarantee passes to a new owner automatically or needs to be transferred. Some terms depend on maintenance, such as continued tree pruning. Ask your solicitor what happens if the contractor has stopped trading and whether any separate insurance backs the guarantee.</p>
@@ -260,17 +273,23 @@
               </tbody>
             </table>
           </div>
-
-          <h2 id="geology">Match the documents to the ground beneath the house</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="geology">Match the documents to the ground beneath the house</h2></div>
+          <div class="part__body">
           <p>The ground changes over short distances in Essex. The British Geological Survey explains how <a href="https://www.bgs.ac.uk/geology-projects/shallow-geohazards/clay-shrink-swell/">clay shrinks and swells</a> with changes in moisture. Sands and gravels are less affected by that cycle, but leaking water can carry fine material out of them and leave the soil beneath a footing poorly supported.</p>
           <p>In Chelmsford, parts of Old Moulsham and the Chelmer valley sit on river gravels, while Springfield, Great Baddow and Galleywood sit on London Clay and Claygate Beds. Our <a href="/subsidence-survey-chelmsford">Chelmsford ground and housing guide</a> explains the difference. For a valley property, a drain survey carries particular weight. Further uphill, the tree history deserves close attention.</p>
           <p><a href="/subsidence-survey-colchester">Colchester's Victorian terraces</a> in Lexden and New Town stand on mixed clay and gravel. Further west, <a href="/subsidence-survey-loughton-epping">Loughton and Epping</a> have clay slopes beside the oaks and hornbeams of Epping Forest.</p>
           <p>In <a href="/subsidence-survey-brentwood">Brentwood</a>, ask about mature garden oaks on the London Clay and Claygate Beds around Shenfield and Warley. <a href="/subsidence-survey-harlow">Harlow's ground</a> varies between Lowestoft boulder clay, glacial sand and London Clay. There, ask whether soil samples were taken from the plot itself.</p>
           <p>Use the <a href="https://geologyviewer.bgs.ac.uk/">BGS Geology Viewer</a> to look at the address, checking both bedrock geology and superficial deposits. Surface sand or gravel can sit on top of clay. A geological map gives a general picture; trial pits or boreholes at the property are better evidence of what lies under its foundations. You can compare other towns in our <a href="/areas-covered">Essex geology overview</a>.</p>
-
-          <h2 id="missing-documents">What to do if documents are missing</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="missing-documents">What to do if documents are missing</h2></div>
+          <div class="part__body">
           <p>Older repairs are often poorly documented, particularly where the seller inherited the house or bought it long after the work was done. Ask your solicitor to work through these steps before you agree to exchange:</p>
-          <ol>
+          <ol class="number-list">
             <li>Ask the seller to check their own purchase papers and any files left by previous owners.</li>
             <li>Ask whether the original engineer, contractor or building control body can supply copies.</li>
             <li>Give your own surveyor or engineer a list of what is still missing, so the inspection can concentrate on those gaps.</li>
@@ -282,10 +301,14 @@
 
           <h3>Does the absence of underpinning mean the repairs were inadequate?</h3>
           <p>No. Historic subsidence may have stopped after a drain was repaired or a nearby tree was managed. In that case, ask for the engineer's explanation of why underpinning was unnecessary and the monitoring records that followed.</p>
-
-          <h2 id="next-step">Send the outstanding questions to your solicitor</h2>
+          </div>
+        </div>
+        <div class="part">
+          <div class="part__head"><h2 id="next-step">Send the outstanding questions to your solicitor</h2></div>
+          <div class="part__body">
           <p>Keep the printed checklist with your survey and send your solicitor the list of missing documents well before the proposed exchange date. If the records still leave the cause or the present condition unclear, you can <a href="/contact">request an independent structural survey</a>. Tell us the Essex postcode and which parts of the house were affected.</p>
           <p>Chelmer Structural may receive a referral fee when an independent engineer or surveyor accepts an introduction. You pay no extra fee to us, and your agreement is directly with the engineer.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -348,7 +371,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>

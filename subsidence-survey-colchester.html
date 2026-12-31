@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.chelmerstructural.co.uk/assets/social-avatar.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0b0c0d">
+  <link rel="preload" href="/assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -88,7 +87,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/" aria-label="Chelmer Structural Home">
-        <img class="brand-logo" src="assets/logo-lockup-light.svg" alt="Chelmer Structural" width="155" height="44">
+        <img class="brand-logo" src="assets/logo-lockup-dark.svg" alt="Chelmer Structural" width="155" height="44">
       </a>
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="/crack-diagnosis-guide">Crack Guide</a>
@@ -123,40 +122,23 @@
 
   <main id="main-content">
 
-    <section class="hero-split">
+    <section class="hero-page">
       <div class="container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="/">Home</a> <span>/</span> <a href="/areas-covered">Essex Areas</a> <span>/</span> <span>Colchester</span>
         </nav>
-        <div class="hero-split__grid">
+        <div class="split">
           <div>
-            <div class="eyebrow-postcodes"><span class="postcode-pill">CO1, CO2, CO3, CO4</span></div>
             <h1>Independent subsidence surveys in Colchester</h1>
             <p class="lead">Colchester sits on a patchwork of London Clay and glacial sand-and-gravel terraces along the River Colne. That mixed geology means cracking in Lexden, New Town, or Wivenhoe can stem from clay shrinkage, leaking drains washing out sandy strata, or normal ageing in Victorian solid-brick walls.</p>
             <div class="cta-row">
               <a class="btn btn-primary" href="/contact">Request a Colchester Survey</a>
-              <a class="btn btn-outline-dark" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
+              <a class="btn btn-quiet" href="/subsidence-survey-costs-essex">Check 2026 Costs</a>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section--chalk">
-      <div class="container">
-        <div class="grid-asym" data-animate>
-          <div class="prose-narrow">
-<h2>Mixed London Clay and glacial sands across CO1 to CO4</h2>
-            <p>Unlike uniformly heavy clay towns further south, Colchester combines London Clay slopes with permeable Kesgrave sands and gravels. On the sandy terraces in Lexden and Stanway, <a href="/leaking-drains-subsidence-essex">a cracked foul drain or soakaway</a> too close to the house can erode supporting fines rapidly. On clay pockets near the Colne valley and Highwoods, mature garden trees drive seasonal late-summer cracking.</p>
-            <h3 style="margin-top: var(--space-8);">Common Colchester housing patterns engineers inspect</h3>
-            <ul class="check-list">
-              <li>New Town and Military Road Victorian terraces: shallow lime-mortar brickwork and rear outriggers that pull away slightly over time.</li>
-              <li>Lexden and Prettygate detached period homes: deep gardens with mature oak, sycamore, and cypress trees near original footings.</li>
-              <li>Wivenhoe and St Johns hillside properties: stepped foundations on sloped clay-and-gravel ground.</li>
-            </ul>
-          </div>
-
-          <aside class="card">
+          <aside class="card card--places">
+            <p class="town-codes">CO1, CO2, CO3, CO4</p>
             <div class="card__tag">Localities covered (CO1, CO2, CO3, CO4)</div>
             <h3>Neighbourhoods across Colchester</h3>
             <p>Independent structural engineer referrals cover Colchester and surrounding villages, including:</p>
@@ -175,40 +157,59 @@
       </div>
     </section>
 
-    <section class="section section--flint">
+    <section class="section">
       <div class="container">
-        <div class="grid-2" data-animate>
-          <div class="card">
-            <div class="card__tag">Common false alarms in Colchester</div>
+        <div class="part">
+          <div class="part__head"><h2>Mixed London Clay and glacial sands across CO1 to CO4</h2></div>
+          <div class="part__body">
+            <p>Unlike uniformly heavy clay towns further south, Colchester combines London Clay slopes with permeable Kesgrave sands and gravels. On the sandy terraces in Lexden and Stanway, <a href="/leaking-drains-subsidence-essex">a cracked foul drain or soakaway</a> too close to the house can erode supporting fines rapidly. On clay pockets near the Colne valley and Highwoods, mature garden trees drive seasonal late-summer cracking.</p>
+            <h3>Common Colchester housing patterns engineers inspect</h3>
+            <ul class="check-list">
+              <li>New Town and Military Road Victorian terraces: shallow lime-mortar brickwork and rear outriggers that pull away slightly over time.</li>
+              <li>Lexden and Prettygate detached period homes: deep gardens with mature oak, sycamore, and cypress trees near original footings.</li>
+              <li>Wivenhoe and St Johns hillside properties: stepped foundations on sloped clay-and-gravel ground.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="rows" data-animate>
+          <div class="row">
+            <div>Common false alarms in Colchester</div>
             <h3>Cracks that look like subsidence but usually are not</h3>
+            <div>
             <ul class="check-list">
               <li>Bay-window settlement in Victorian terraces where the bay was built shallower than the main front wall a century ago.</li>
               <li>Sulphate attack or frost spalling in soft historic Essex bricks mistaken for structural movement.</li>
               <li>Plaster debonding on lath-and-plaster ceilings in Georgian and Victorian CO1 townhouses.</li>
             </ul>
+            </div>
           </div>
 
-          <div class="card">
-            <div class="card__tag">2026 cost &amp; independence reminder</div>
+          <div class="row">
+            <div>2026 cost &amp; independence reminder</div>
             <h3>What an independent Colchester survey costs</h3>
+            <div>
             <p>
               Specific chartered structural engineer inspections typically cost &pound;625 to &pound;1,725 (average &pound;1,175, Checkatrade). By contrast, ABI reported that the average UK domestic subsidence claim reached &pound;20,000 in Q2 2026.
             </p>
             <p>
               An impartial engineer gives you a BRE Digest 251 classification, likely cause, and practical next steps without trying to sell underpinning. We do not handle insurance claims.
             </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--chalk">
+    <section class="section">
       <div class="container">
-        <div class="section-header--stack" data-animate>
-<h2>Frequently asked questions</h2>
-        </div>
-
-        <div class="faq-list" data-animate>
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <div class="faq-list" data-animate>
           <details>
             <summary>Do Colchester Victorian terraces always need underpinning if a rear outrigger cracks?</summary>
             <p>Rarely. Many Victorian rear kitchens sit on shallower footings than the main house. An independent structural engineer can confirm whether helical masonry stitching and drain repair are sufficient without underpinning.</p>
@@ -218,12 +219,17 @@
             <p>Yes. A specific structural engineer inspection typically turns around in 3 to 7 working days and gives mortgage lenders the formal chartered sign-off they request.</p>
           </details>
         </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="cta-row" style="margin-top: var(--space-10);">
+    <section class="section closing closing--links">
+      <div class="container closing-text">
+        <div class="cta-row">
           <a class="btn btn-primary" href="/contact">Request an Independent Colchester Survey</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-chelmsford">Chelmsford</a>
-          <a class="btn btn-outline-dark" href="/subsidence-survey-southend-on-sea">Southend-on-Sea</a>
-          <a class="btn btn-outline-dark" href="/pre-purchase-structural-survey">Pre-Purchase Clay Surveys</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-chelmsford">Chelmsford</a>
+          <a class="btn btn-quiet" href="/subsidence-survey-southend-on-sea">Southend-on-Sea</a>
+          <a class="btn btn-quiet" href="/pre-purchase-structural-survey">Pre-Purchase Clay Surveys</a>
         </div>
       </div>
     </section>
@@ -287,7 +293,7 @@
       <div class="footer-bottom">
         <div>
           <div>&copy; 2026 Chelmer Structural. Independent Essex subsidence guidance and survey referrals.</div>
-          <div style="margin-top: 0.25rem;">Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
+          <div>Chelmer Structural is run by AB Systems Group Ltd (company no. 17236144)</div>
         </div>
         <a href="#" data-ab-phone hidden></a>
       </div>
