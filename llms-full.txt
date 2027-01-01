@@ -83,3 +83,8 @@ Summary: Printable pre-exchange checklist for buyers of Essex houses with previo
 ### Crack Monitoring Sheet for Essex Homes
 URL: https://www.chelmerstructural.co.uk/crack-monitoring-sheet-essex
 Summary: Main page for monitoring a crack over time. Offers a downloadable A4 PDF of a blank crack-monitoring sheet, an Excel workbook and CSV with date, crack reference, location, width in mm and notes, and a chart of width over time per crack. A browser checker matches a width in mm to BRE Digest 251 categories 0 to 5, with the note that width alone is not a diagnosis. Explains crack-width gauges, tell-tale monitors, pencil marks, measuring at the same points, seasonal London Clay movement, and when to get an inspection. The sheet and spreadsheet may be reused under CC BY 4.0 with credit to Chelmer Structural.
+
+### Braintree Subsidence Survey (CM7, CM77)
+URL: https://www.chelmerstructural.co.uk/subsidence-survey-braintree
+Summary: Independent subsidence survey referrals for Braintree, Bocking, Bocking Churchstreet and Great Notley. Covers local geology and checks for cracks in houses of different ages and construction.
+Details: Chalky boulder clay forms much of the higher ground, including Great Notley. Kesgrave Sands and Gravels, laid down by the former Thames, crop out along the River Brain, where springs occur. London Clay is exposed mainly in the valleys; Bocking Churchstreet has Blackwater terraces, and river floors have soft alluvium. Housing covered includes rendered and brick-fronted timber-framed buildings, Victorian terraces, Courtauld cottages and the Crittall concrete houses on Clockhouse Way. Includes Braintree District Council tree rules and drainage checks.
